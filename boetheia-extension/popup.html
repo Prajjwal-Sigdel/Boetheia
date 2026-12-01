@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Boētheia Page Inspector</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Boētheia Inspector</h1>
+      <div class="actions">
+        <button id="inspect" type="button">Re-inspect</button>
+        <button id="copy" type="button" disabled>Copy JSON</button>
+      </div>
+    </header>
+    <p id="status" role="status">Starting…</p>
+    <main id="result"></main>
+    <script type="module" src="dist/popup.js"></script>
+  </body>
+</html>

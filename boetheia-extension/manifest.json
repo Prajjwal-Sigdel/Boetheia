@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Boētheia Page Inspector (sample)",
+  "version": "0.1.0",
+  "description": "Sample extension: inspects the current page and lists its title, URL, headings, links, buttons, form controls (never their values), roles and accessible names.",
+  "action": {
+    "default_title": "Inspect this page",
+    "default_popup": "popup.html"
+  },
+  "permissions": ["activeTab", "scripting"]
+}
