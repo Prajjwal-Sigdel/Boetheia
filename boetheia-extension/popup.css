@@ -1,0 +1,18 @@
+:root { color-scheme: light dark; font: 13px/1.4 system-ui, sans-serif; }
+body { width: 440px; max-height: 560px; overflow-y: auto; margin: 0; padding: 10px 12px 14px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+h1 { font-size: 15px; margin: 0; }
+.actions { display: flex; gap: 6px; }
+button { font: inherit; padding: 3px 9px; cursor: pointer; }
+#status { margin: 8px 0; color: GrayText; }
+details { margin: 4px 0; border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent); padding-top: 4px; }
+summary { cursor: pointer; font-weight: 600; }
+ul { list-style: none; margin: 4px 0 2px; padding: 0; }
+li { padding: 3px 0; display: flex; flex-wrap: wrap; gap: 2px 8px; }
+.name { font-weight: 500; }
+.unnamed { font-style: italic; color: #b45309; }
+.meta { color: GrayText; font-size: 12px; }
+.secondary { flex-basis: 100%; color: GrayText; font-size: 11px; word-break: break-all; }
+.page { margin-bottom: 6px; }
+.empty { color: GrayText; margin: 4px 0; }
+pre { max-height: 220px; overflow: auto; font-size: 11px; background: color-mix(in srgb, currentColor 8%, transparent); padding: 6px; }

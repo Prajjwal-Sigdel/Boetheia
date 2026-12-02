@@ -1,0 +1,15 @@
+{
+  "name": "boetheia-page-inspector",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "@types/chrome": "*",
+    "typescript": "^7.0.2"
+  }
+}
