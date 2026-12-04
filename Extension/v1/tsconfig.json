@@ -1,6 +1,7 @@
 {
   "compilerOptions": {
     "target": "ES2022",
+<<<<<<< HEAD
     "lib": ["ES2022", "DOM", "DOM.Iterable"],
     "module": "ESNext",
     "moduleResolution": "Bundler",
@@ -15,4 +16,18 @@
     "types": ["chrome"]
   },
   "include": ["src/**/*.ts"]
+=======
+    "module": "ES2022",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": ["chrome"],
+    "strict": true,
+    "noUncheckedIndexedAccess": false,
+    "rootDir": "src",
+    "outDir": "dist",
+    "sourceMap": false,
+    "skipLibCheck": true
+  },
+  "include": ["src"]
+>>>>>>> 6f780a8 (Removed boetheia-page-inspector)
 }
