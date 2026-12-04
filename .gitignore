@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 node_modeules/
 venv/
+=======
+/node_modeules
+/venv
+>>>>>>> a1e6e36 (added git ignore)
