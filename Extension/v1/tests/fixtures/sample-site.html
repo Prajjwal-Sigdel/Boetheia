@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sample .np Registry</title>
+  <meta name="description" content="Fixture modelled on a div-soup registry site.">
+  <link rel="canonical" href="/userdomain?utm_source=x">
+  <style>
+    body { margin: 0; font-family: sans-serif; }
+    .menu ul ul { max-height: 0; overflow: hidden; }          /* collapsed submenu */
+    .menu li { list-style: none; }
+    .spacer { height: 2600px; }
+    .gone { display: none; }
+    .sr { position: absolute; left: -9999px; }
+  </style>
+</head>
+<body>
+  <div><div><a id="logo" href="/"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" width="40" height="20"></a></div></div>
+
+  <div class="menu"><ul>
+    <li><a href="/">Home</a></li>
+    <li><a href="/userdomain">.np Domain</a>
+      <ul><li><a href="/registry-statement">Registry Statement</a></li><li><a href="/np-ccTLDs">np-extensions</a></li></ul>
+    </li>
+    <li><a href="http://nitc.gov.np/" target="_blank" rel="noopener">.gov.np Registration</a></li>
+    <li><a href="#main">Skip to content</a></li>
+    <li><a href="mailto:hostmaster@example.com.np">hostmaster@example.com.np</a></li>
+    <li><a href="tel:+97714211963">Call us</a></li>
+    <li><a href="javascript:void(0)">Open chat</a></li>
+    <li><a href="/files/policy.pdf">Registry policy</a></li>
+    <li><a href="/reset?token=abcdefghijklmnopqrstuvwxyz0123456789ABCD&page=2">Reset</a></li>
+  </ul></div>
+
+  <nav aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/userdomain" aria-current="page">Domains</a></li></ol></nav>
+
+  <div id="main">
+    <h2>Apply new domain</h2>
+    <form action="/checkdomain" method="post">
+      <div><input type="text" name="d" placeholder="eg. domainname" required value="TYPED-SECRET-VALUE" autocomplete="off" maxlength="63" pattern="[a-z0-9-]+"></div>
+      <div>
+        <span id="s2" class="select2" role="combobox" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="s2-container" tabindex="0">
+          <span id="s2-container">.com.np</span>
+        </span>
+      </div>
+      <fieldset><legend>Registrant type</legend>
+        <label><input type="radio" name="r" value="a" checked> Individual</label>
+        <label><input type="radio" name="r" value="b"> Organisation</label>
+      </fieldset>
+      <label>Agree <input type="checkbox" name="t" checked></label>
+      <button type="submit">Search</button>
+    </form>
+    <button type="submit" id="stray">Next slide</button>
+
+    <h2>Your domain status</h2>
+    <label>Show entries <select name="len"><option>10</option><option selected>25</option><option>50</option></select></label>
+    <table><thead><tr><th>S.N.</th><th>Domain</th><th>Status</th></tr></thead>
+      <tbody><tr><td>1</td><td>private-customer-domain.com.np</td><td>Active</td></tr><tr><td>2</td><td>another-private.com.np</td><td>Pending</td></tr></tbody></table>
+    <ul><li><a href="/userdomain?page=1">Previous</a></li><li><a href="/userdomain?page=3">Next</a></li></ul>
+
+    <div role="tablist" aria-label="Details">
+      <button role="tab" id="t1" aria-selected="true" aria-controls="p1">Overview</button>
+      <button role="tab" id="t2" aria-selected="false" aria-controls="p2">History</button>
+    </div>
+    <div role="tabpanel" id="p1" aria-labelledby="t1">Panel one</div>
+    <div role="tabpanel" id="p2" aria-labelledby="t2" hidden>Panel two</div>
+
+    <details><summary>More information</summary><p>Hidden until opened.</p></details>
+    <div role="alert" id="alerts">Domain foo-private.com.np is taken</div>
+  </div>
+
+  <div class="gone"><a href="/never">display none link</a></div>
+  <div aria-hidden="true"><a href="/clone">aria-hidden clone</a></div>
+  <iframe title="Map" src="about:blank" width="200" height="100"></iframe>
+  <div id="host"></div>
+
+  <div class="spacer"></div>
+  <footer><h2>Contact</h2><a href="/contact-us">Contact</a><a href="https://example.org/">Partner site</a></footer>
+  <div id="cookie" role="dialog" aria-modal="true" aria-label="Cookie notice" style="position:fixed;bottom:0;left:0;background:#eee;padding:8px">
+    <button id="accept">Accept cookies</button>
+  </div>
+
+  <script>
+    const root = document.getElementById('host').attachShadow({ mode: 'open' });
+    root.innerHTML = '<button>Shadow button</button><a href="/in-shadow">Shadow link</a>';
+    document.getElementById('accept').addEventListener('click', () => { document.getElementById('cookie').hidden = true; });
+    document.getElementById('t2').addEventListener('click', () => {
+      document.getElementById('t1').setAttribute('aria-selected','false');
+      document.getElementById('t2').setAttribute('aria-selected','true');
+    });
+  </script>
+</body>
+</html>

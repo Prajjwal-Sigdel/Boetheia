@@ -1,0 +1,3014 @@
+{
+  "schemaVersion": "3.0",
+  "layer": "raw",
+  "session": {
+    "documentId": "mx7d2friiahg2t",
+    "sequence": 1
+  },
+  "capturedAt": "2026-12-03T09:37:19.192Z",
+  "extractor": {
+    "name": "boetheia-inspector",
+    "version": "3.0.0"
+  },
+  "page": {
+    "title": "Sample .np Registry",
+    "url": "http://localhost:45465/tests/fixtures/sample-site.html",
+    "origin": "http://localhost:45465",
+    "pathname": "/tests/fixtures/sample-site.html",
+    "lang": "en",
+    "dir": null,
+    "description": "Fixture modelled on a div-soup registry site.",
+    "readyState": "complete",
+    "visibilityState": "visible",
+    "dominantScript": "latin",
+    "canonicalUrl": "http://localhost:45465/userdomain?utm_source=x",
+    "relLinks": [
+      {
+        "rel": "canonical",
+        "href": "http://localhost:45465/userdomain?utm_source=x"
+      }
+    ],
+    "focusedElementId": null
+  },
+  "viewport": {
+    "width": 1000,
+    "height": 700,
+    "scrollX": 0,
+    "scrollY": 0,
+    "documentWidth": 1000,
+    "documentHeight": 3590,
+    "devicePixelRatio": 1
+  },
+  "elements": [
+    {
+      "id": "e1",
+      "order": 0,
+      "parentId": null,
+      "depth": 0,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#logo",
+        "domId": "logo",
+        "inShadowRoot": false,
+        "fingerprint": "be4b113d"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 6,
+          "width": 40,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "",
+        "source": "none",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "http://localhost:45465/",
+      "destination": "internal",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": false,
+        "hasImage": true,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e2",
+      "order": 1,
+      "parentId": null,
+      "depth": 0,
+      "tag": "ul",
+      "role": "list",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > div:nth-of-type(2) > ul",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "cd444e13"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 40,
+          "width": 1000,
+          "height": 162
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "",
+        "source": "none",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "container",
+      "itemCount": 9,
+      "table": null,
+      "live": null
+    },
+    {
+      "id": "e3",
+      "order": 2,
+      "parentId": "e2",
+      "depth": 1,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > div:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "6886f916"
+      },
+      "geometry": {
+        "box": {
+          "x": 40,
+          "y": 40,
+          "width": 43,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Home",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "http://localhost:45465/",
+      "destination": "internal",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e4",
+      "order": 3,
+      "parentId": "e2",
+      "depth": 1,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > div:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "8696f506"
+      },
+      "geometry": {
+        "box": {
+          "x": 40,
+          "y": 58,
+          "width": 82,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": ".np Domain",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "http://localhost:45465/userdomain",
+      "destination": "internal",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e5",
+      "order": 4,
+      "parentId": "e2",
+      "depth": 1,
+      "tag": "ul",
+      "role": "list",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > div:nth-of-type(2) > ul > li:nth-of-type(2) > ul",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "cd444e13"
+      },
+      "geometry": {
+        "box": {
+          "x": 40,
+          "y": 76,
+          "width": 960,
+          "height": 0
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "",
+        "source": "none",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "container",
+      "itemCount": 2,
+      "table": null,
+      "live": null
+    },
+    {
+      "id": "e6",
+      "order": 5,
+      "parentId": "e5",
+      "depth": 2,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > div:nth-of-type(2) > ul > li:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "0a202910"
+      },
+      "geometry": {
+        "box": {
+          "x": 80,
+          "y": 76,
+          "width": 136,
+          "height": 17
+        },
+        "visibility": "clipped",
+        "inViewport": false
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Registry Statement",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "http://localhost:45465/registry-statement",
+      "destination": "internal",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e7",
+      "order": 6,
+      "parentId": "e5",
+      "depth": 2,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > div:nth-of-type(2) > ul > li:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "d1edea00"
+      },
+      "geometry": {
+        "box": {
+          "x": 80,
+          "y": 94,
+          "width": 100,
+          "height": 17
+        },
+        "visibility": "clipped",
+        "inViewport": false
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "np-extensions",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "http://localhost:45465/np-ccTLDs",
+      "destination": "internal",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e8",
+      "order": 7,
+      "parentId": "e2",
+      "depth": 1,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > div:nth-of-type(2) > ul > li:nth-of-type(3) > a",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "7b5466c5"
+      },
+      "geometry": {
+        "box": {
+          "x": 40,
+          "y": 76,
+          "width": 141,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": ".gov.np Registration",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "http://nitc.gov.np/",
+      "destination": "external",
+      "fileType": null,
+      "target": "_blank",
+      "rel": "noopener",
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e9",
+      "order": 8,
+      "parentId": "e2",
+      "depth": 1,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > div:nth-of-type(2) > ul > li:nth-of-type(4) > a",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "16c9b084"
+      },
+      "geometry": {
+        "box": {
+          "x": 40,
+          "y": 94,
+          "width": 106,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Skip to content",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "http://localhost:45465/tests/fixtures/sample-site.html#main",
+      "destination": "same-page",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e10",
+      "order": 9,
+      "parentId": "e2",
+      "depth": 1,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > div:nth-of-type(2) > ul > li:nth-of-type(5) > a",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "7e7928ae"
+      },
+      "geometry": {
+        "box": {
+          "x": 40,
+          "y": 112,
+          "width": 213,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "hostmaster@example.com.np",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "mailto:hostmaster@example.com.np",
+      "destination": "mailto",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e11",
+      "order": 10,
+      "parentId": "e2",
+      "depth": 1,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > div:nth-of-type(2) > ul > li:nth-of-type(6) > a",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "d2840486"
+      },
+      "geometry": {
+        "box": {
+          "x": 40,
+          "y": 130,
+          "width": 49,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Call us",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "tel:+97714211963",
+      "destination": "tel",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e12",
+      "order": 11,
+      "parentId": "e2",
+      "depth": 1,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > div:nth-of-type(2) > ul > li:nth-of-type(7) > a",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "d4741380"
+      },
+      "geometry": {
+        "box": {
+          "x": 40,
+          "y": 148,
+          "width": 74,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Open chat",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": null,
+      "destination": "script",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e13",
+      "order": 12,
+      "parentId": "e2",
+      "depth": 1,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > div:nth-of-type(2) > ul > li:nth-of-type(8) > a",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "0a36ddfc"
+      },
+      "geometry": {
+        "box": {
+          "x": 40,
+          "y": 166,
+          "width": 104,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Registry policy",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "http://localhost:45465/files/policy.pdf",
+      "destination": "internal",
+      "fileType": "pdf",
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e14",
+      "order": 13,
+      "parentId": "e2",
+      "depth": 1,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > div:nth-of-type(2) > ul > li:nth-of-type(9) > a",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "72e01f21"
+      },
+      "geometry": {
+        "box": {
+          "x": 40,
+          "y": 184,
+          "width": 42,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Reset",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "http://localhost:45465/reset?token=REDACTED&page=2",
+      "destination": "internal",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e15",
+      "order": 14,
+      "parentId": null,
+      "depth": 0,
+      "tag": "nav",
+      "role": "navigation",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > nav",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "7adc93e6"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 218,
+          "width": 1000,
+          "height": 36
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Breadcrumb",
+        "source": "aria-label",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "landmark"
+    },
+    {
+      "id": "e16",
+      "order": 15,
+      "parentId": "e15",
+      "depth": 1,
+      "tag": "ol",
+      "role": "list",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > nav > ol",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "cd444e13"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 218,
+          "width": 1000,
+          "height": 36
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "",
+        "source": "none",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "container",
+      "itemCount": 2,
+      "table": null,
+      "live": null
+    },
+    {
+      "id": "e17",
+      "order": 16,
+      "parentId": "e16",
+      "depth": 2,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > nav > ol > li:nth-of-type(1) > a",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "6886f916"
+      },
+      "geometry": {
+        "box": {
+          "x": 40,
+          "y": 218,
+          "width": 43,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Home",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "http://localhost:45465/",
+      "destination": "internal",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e18",
+      "order": 17,
+      "parentId": "e16",
+      "depth": 2,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > nav > ol > li:nth-of-type(2) > a",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "83dee2f3"
+      },
+      "geometry": {
+        "box": {
+          "x": 40,
+          "y": 236,
+          "width": 63,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": "page",
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Domains",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "http://localhost:45465/userdomain",
+      "destination": "internal",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e19",
+      "order": 18,
+      "parentId": null,
+      "depth": 0,
+      "tag": "h2",
+      "role": "heading",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#main > h2:nth-of-type(1)",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "3958327d"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 274,
+          "width": 1000,
+          "height": 28
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Apply new domain",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "heading",
+      "level": 2
+    },
+    {
+      "id": "e20",
+      "order": 19,
+      "parentId": null,
+      "depth": 0,
+      "tag": "form",
+      "role": "form",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#main > form",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "a6ed1949"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 322,
+          "width": 1000,
+          "height": 117
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "",
+        "source": "none",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "form",
+      "action": "http://localhost:45465/checkdomain",
+      "method": "post",
+      "noValidate": false,
+      "fieldIds": [
+        "e21",
+        "e22",
+        "e24",
+        "e25",
+        "e26"
+      ],
+      "submitIds": [
+        "e27"
+      ]
+    },
+    {
+      "id": "e21",
+      "order": 20,
+      "parentId": "e20",
+      "depth": 1,
+      "tag": "input",
+      "role": "textbox",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#main > form > div:nth-of-type(1) > input",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "d786888e"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 322,
+          "width": 185,
+          "height": 21
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": true,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "eg. domainname",
+        "source": "placeholder",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "form-control",
+      "native": true,
+      "inputType": "text",
+      "formId": "e20",
+      "placeholder": "eg. domainname",
+      "autocomplete": "off",
+      "validation": {
+        "pattern": "[a-z0-9-]+",
+        "minLength": null,
+        "maxLength": 63,
+        "min": null,
+        "max": null,
+        "step": null,
+        "multiple": false,
+        "accept": null
+      },
+      "groupName": null,
+      "optionCount": null,
+      "nameMayReflectValue": false
+    },
+    {
+      "id": "e22",
+      "order": 21,
+      "parentId": "e20",
+      "depth": 1,
+      "tag": "span",
+      "role": "combobox",
+      "roleSource": "explicit",
+      "locator": {
+        "selector": "#s2",
+        "domId": "s2",
+        "inShadowRoot": false,
+        "fingerprint": "f3755614"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 343,
+          "width": 57,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": false,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": "listbox",
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "",
+        "source": "none",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "form-control",
+      "native": false,
+      "inputType": null,
+      "formId": "e20",
+      "placeholder": null,
+      "autocomplete": null,
+      "validation": {
+        "pattern": null,
+        "minLength": null,
+        "maxLength": null,
+        "min": null,
+        "max": null,
+        "step": null,
+        "multiple": false,
+        "accept": null
+      },
+      "groupName": null,
+      "optionCount": null,
+      "nameMayReflectValue": false
+    },
+    {
+      "id": "e23",
+      "order": 22,
+      "parentId": "e20",
+      "depth": 1,
+      "tag": "fieldset",
+      "role": "group",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#main > form > fieldset",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "19695ad5"
+      },
+      "geometry": {
+        "box": {
+          "x": 2,
+          "y": 361,
+          "width": 996,
+          "height": 56
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Registrant type",
+        "source": "legend",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "container",
+      "itemCount": null,
+      "table": null,
+      "live": null
+    },
+    {
+      "id": "e24",
+      "order": 23,
+      "parentId": "e23",
+      "depth": 2,
+      "tag": "input",
+      "role": "radio",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#main > form > fieldset > label:nth-of-type(1) > input",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "96bc9d8b"
+      },
+      "geometry": {
+        "box": {
+          "x": 21,
+          "y": 387,
+          "width": 13,
+          "height": 13
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Individual",
+        "source": "label",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "form-control",
+      "native": true,
+      "inputType": "radio",
+      "formId": "e20",
+      "placeholder": null,
+      "autocomplete": null,
+      "validation": {
+        "pattern": null,
+        "minLength": null,
+        "maxLength": null,
+        "min": null,
+        "max": null,
+        "step": null,
+        "multiple": false,
+        "accept": null
+      },
+      "groupName": "Registrant type",
+      "optionCount": null,
+      "nameMayReflectValue": false
+    },
+    {
+      "id": "e25",
+      "order": 24,
+      "parentId": "e23",
+      "depth": 2,
+      "tag": "input",
+      "role": "radio",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#main > form > fieldset > label:nth-of-type(2) > input",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "727096f4"
+      },
+      "geometry": {
+        "box": {
+          "x": 119,
+          "y": 387,
+          "width": 13,
+          "height": 13
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Organisation",
+        "source": "label",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "form-control",
+      "native": true,
+      "inputType": "radio",
+      "formId": "e20",
+      "placeholder": null,
+      "autocomplete": null,
+      "validation": {
+        "pattern": null,
+        "minLength": null,
+        "maxLength": null,
+        "min": null,
+        "max": null,
+        "step": null,
+        "multiple": false,
+        "accept": null
+      },
+      "groupName": "Registrant type",
+      "optionCount": null,
+      "nameMayReflectValue": false
+    },
+    {
+      "id": "e26",
+      "order": 25,
+      "parentId": "e20",
+      "depth": 1,
+      "tag": "input",
+      "role": "checkbox",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#main > form > label > input",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "ca9e87c4"
+      },
+      "geometry": {
+        "box": {
+          "x": 51,
+          "y": 419,
+          "width": 13,
+          "height": 13
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Agree",
+        "source": "label",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "form-control",
+      "native": true,
+      "inputType": "checkbox",
+      "formId": "e20",
+      "placeholder": null,
+      "autocomplete": null,
+      "validation": {
+        "pattern": null,
+        "minLength": null,
+        "maxLength": null,
+        "min": null,
+        "max": null,
+        "step": null,
+        "multiple": false,
+        "accept": null
+      },
+      "groupName": null,
+      "optionCount": null,
+      "nameMayReflectValue": false
+    },
+    {
+      "id": "e27",
+      "order": 26,
+      "parentId": "e20",
+      "depth": 1,
+      "tag": "button",
+      "role": "button",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#main > form > button",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "79490317"
+      },
+      "geometry": {
+        "box": {
+          "x": 72,
+          "y": 417,
+          "width": 58,
+          "height": 21
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Search",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "button",
+      "type": "submit",
+      "formId": "e20",
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e28",
+      "order": 27,
+      "parentId": null,
+      "depth": 0,
+      "tag": "button",
+      "role": "button",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#stray",
+        "domId": "stray",
+        "inShadowRoot": false,
+        "fingerprint": "d0f83a9f"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 438,
+          "width": 75,
+          "height": 21
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Next slide",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "button",
+      "type": "button",
+      "formId": null,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e29",
+      "order": 28,
+      "parentId": null,
+      "depth": 0,
+      "tag": "h2",
+      "role": "heading",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#main > h2:nth-of-type(2)",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "f1d16dcc"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 479,
+          "width": 1000,
+          "height": 28
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Your domain status",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "heading",
+      "level": 2
+    },
+    {
+      "id": "e30",
+      "order": 29,
+      "parentId": null,
+      "depth": 0,
+      "tag": "select",
+      "role": "combobox",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#main > label > select",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "c699821f"
+      },
+      "geometry": {
+        "box": {
+          "x": 97,
+          "y": 527,
+          "width": 37,
+          "height": 19
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Show entries",
+        "source": "label",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "form-control",
+      "native": true,
+      "inputType": null,
+      "formId": null,
+      "placeholder": null,
+      "autocomplete": null,
+      "validation": {
+        "pattern": null,
+        "minLength": null,
+        "maxLength": null,
+        "min": null,
+        "max": null,
+        "step": null,
+        "multiple": false,
+        "accept": null
+      },
+      "groupName": null,
+      "optionCount": 3,
+      "nameMayReflectValue": false
+    },
+    {
+      "id": "e31",
+      "order": 30,
+      "parentId": null,
+      "depth": 0,
+      "tag": "table",
+      "role": "table",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#main > table",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "693fbba1"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 546,
+          "width": 338,
+          "height": 68
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "",
+        "source": "none",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "container",
+      "itemCount": null,
+      "table": {
+        "rowCount": 3,
+        "columnCount": 3,
+        "columnHeaders": [
+          "S.N.",
+          "Domain",
+          "Status"
+        ]
+      },
+      "live": null
+    },
+    {
+      "id": "e32",
+      "order": 31,
+      "parentId": null,
+      "depth": 0,
+      "tag": "ul",
+      "role": "list",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#main > ul",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "cd444e13"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 630,
+          "width": 1000,
+          "height": 36
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "",
+        "source": "none",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "container",
+      "itemCount": 2,
+      "table": null,
+      "live": null
+    },
+    {
+      "id": "e33",
+      "order": 32,
+      "parentId": "e32",
+      "depth": 1,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#main > ul > li:nth-of-type(1) > a",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "69357c0b"
+      },
+      "geometry": {
+        "box": {
+          "x": 40,
+          "y": 630,
+          "width": 62,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Previous",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "http://localhost:45465/userdomain?page=1",
+      "destination": "internal",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e34",
+      "order": 33,
+      "parentId": "e32",
+      "depth": 1,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#main > ul > li:nth-of-type(2) > a",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "1569bcbf"
+      },
+      "geometry": {
+        "box": {
+          "x": 40,
+          "y": 648,
+          "width": 33,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Next",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "http://localhost:45465/userdomain?page=3",
+      "destination": "internal",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e35",
+      "order": 34,
+      "parentId": null,
+      "depth": 0,
+      "tag": "div",
+      "role": "tablist",
+      "roleSource": "explicit",
+      "locator": {
+        "selector": "#main > div:nth-of-type(1)",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "c27f8632"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 682,
+          "width": 1000,
+          "height": 21
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Details",
+        "source": "aria-label",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "container",
+      "itemCount": 2,
+      "table": null,
+      "live": null
+    },
+    {
+      "id": "e36",
+      "order": 35,
+      "parentId": "e35",
+      "depth": 1,
+      "tag": "button",
+      "role": "tab",
+      "roleSource": "explicit",
+      "locator": {
+        "selector": "#t1",
+        "domId": "t1",
+        "inShadowRoot": false,
+        "fingerprint": "64eafda3"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 682,
+          "width": 72,
+          "height": 21
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": true,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [
+          "p1"
+        ],
+        "controls": [
+          "e38"
+        ]
+      },
+      "name": {
+        "text": "Overview",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "widget"
+    },
+    {
+      "id": "e37",
+      "order": 36,
+      "parentId": "e35",
+      "depth": 1,
+      "tag": "button",
+      "role": "tab",
+      "roleSource": "explicit",
+      "locator": {
+        "selector": "#t2",
+        "domId": "t2",
+        "inShadowRoot": false,
+        "fingerprint": "c3720378"
+      },
+      "geometry": {
+        "box": {
+          "x": 76,
+          "y": 682,
+          "width": 57,
+          "height": 21
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": false,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [
+          "p2"
+        ],
+        "controls": []
+      },
+      "name": {
+        "text": "History",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "widget"
+    },
+    {
+      "id": "e38",
+      "order": 37,
+      "parentId": null,
+      "depth": 0,
+      "tag": "div",
+      "role": "tabpanel",
+      "roleSource": "explicit",
+      "locator": {
+        "selector": "#p1",
+        "domId": "p1",
+        "inShadowRoot": false,
+        "fingerprint": "85ce0b35"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 703,
+          "width": 1000,
+          "height": 18
+        },
+        "visibility": "visible",
+        "inViewport": false
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Overview",
+        "source": "aria-labelledby",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "container",
+      "itemCount": null,
+      "table": null,
+      "live": null
+    },
+    {
+      "id": "e39",
+      "order": 38,
+      "parentId": null,
+      "depth": 0,
+      "tag": "summary",
+      "role": "button",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#main > details > summary",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "4a5e8f42"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 721,
+          "width": 1000,
+          "height": 18
+        },
+        "visibility": "visible",
+        "inViewport": false
+      },
+      "states": {
+        "disabled": false,
+        "expanded": false,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "More information",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "button",
+      "type": null,
+      "formId": null,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e40",
+      "order": 39,
+      "parentId": null,
+      "depth": 0,
+      "tag": "div",
+      "role": "alert",
+      "roleSource": "explicit",
+      "locator": {
+        "selector": "#alerts",
+        "domId": "alerts",
+        "inShadowRoot": false,
+        "fingerprint": "fa75af4b"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 739,
+          "width": 1000,
+          "height": 18
+        },
+        "visibility": "visible",
+        "inViewport": false
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "",
+        "source": "none",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "container",
+      "itemCount": null,
+      "table": null,
+      "live": "assertive"
+    },
+    {
+      "id": "e41",
+      "order": 40,
+      "parentId": null,
+      "depth": 0,
+      "tag": "iframe",
+      "role": "iframe",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > iframe",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "0e5d0b55"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 775,
+          "width": 204,
+          "height": 104
+        },
+        "visibility": "visible",
+        "inViewport": false
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Map",
+        "source": "title",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "frame",
+      "src": null,
+      "title": "Map",
+      "accessible": true
+    },
+    {
+      "id": "e42",
+      "order": 41,
+      "parentId": null,
+      "depth": 0,
+      "tag": "button",
+      "role": "button",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "button",
+        "domId": null,
+        "inShadowRoot": true,
+        "fingerprint": "beaa35db"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 883,
+          "width": 105,
+          "height": 21
+        },
+        "visibility": "visible",
+        "inViewport": false
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Shadow button",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "button",
+      "type": "button",
+      "formId": null,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e43",
+      "order": 42,
+      "parentId": null,
+      "depth": 0,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "a",
+        "domId": null,
+        "inShadowRoot": true,
+        "fingerprint": "dd78e449"
+      },
+      "geometry": {
+        "box": {
+          "x": 105,
+          "y": 884,
+          "width": 86,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": false
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Shadow link",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "http://localhost:45465/in-shadow",
+      "destination": "internal",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e44",
+      "order": 43,
+      "parentId": null,
+      "depth": 0,
+      "tag": "footer",
+      "role": "contentinfo",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > footer",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "06a1b320"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 3524,
+          "width": 1000,
+          "height": 66
+        },
+        "visibility": "visible",
+        "inViewport": false
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "",
+        "source": "none",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "landmark"
+    },
+    {
+      "id": "e45",
+      "order": 44,
+      "parentId": "e44",
+      "depth": 1,
+      "tag": "h2",
+      "role": "heading",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > footer > h2",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "3dc54473"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 3524,
+          "width": 1000,
+          "height": 28
+        },
+        "visibility": "visible",
+        "inViewport": false
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Contact",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "heading",
+      "level": 2
+    },
+    {
+      "id": "e46",
+      "order": 45,
+      "parentId": "e44",
+      "depth": 1,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > footer > a:nth-of-type(1)",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "7fff34d6"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 3572,
+          "width": 55,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": false
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Contact",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "http://localhost:45465/contact-us",
+      "destination": "internal",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e47",
+      "order": 46,
+      "parentId": "e44",
+      "depth": 1,
+      "tag": "a",
+      "role": "link",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "html > body > footer > a:nth-of-type(2)",
+        "domId": null,
+        "inShadowRoot": false,
+        "fingerprint": "0726be5c"
+      },
+      "geometry": {
+        "box": {
+          "x": 55,
+          "y": 3572,
+          "width": 82,
+          "height": 17
+        },
+        "visibility": "visible",
+        "inViewport": false
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Partner site",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "link",
+      "href": "https://example.org/",
+      "destination": "external",
+      "fileType": null,
+      "target": null,
+      "rel": null,
+      "download": false,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    },
+    {
+      "id": "e48",
+      "order": 47,
+      "parentId": null,
+      "depth": 0,
+      "tag": "div",
+      "role": "dialog",
+      "roleSource": "explicit",
+      "locator": {
+        "selector": "#cookie",
+        "domId": "cookie",
+        "inShadowRoot": false,
+        "fingerprint": "a5f91521"
+      },
+      "geometry": {
+        "box": {
+          "x": 0,
+          "y": 663,
+          "width": 122,
+          "height": 37
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Cookie notice",
+        "source": "aria-label",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "dialog",
+      "modal": true
+    },
+    {
+      "id": "e49",
+      "order": 48,
+      "parentId": "e48",
+      "depth": 1,
+      "tag": "button",
+      "role": "button",
+      "roleSource": "implicit",
+      "locator": {
+        "selector": "#accept",
+        "domId": "accept",
+        "inShadowRoot": false,
+        "fingerprint": "bbf8fb42"
+      },
+      "geometry": {
+        "box": {
+          "x": 8,
+          "y": 671,
+          "width": 106,
+          "height": 21
+        },
+        "visibility": "visible",
+        "inViewport": true
+      },
+      "states": {
+        "disabled": false,
+        "expanded": null,
+        "selected": null,
+        "pressed": null,
+        "checked": null,
+        "current": null,
+        "required": false,
+        "readOnly": false,
+        "invalid": false,
+        "busy": false,
+        "hasPopup": null,
+        "focused": false
+      },
+      "relations": {
+        "controlsDomIds": [],
+        "controls": []
+      },
+      "name": {
+        "text": "Accept cookies",
+        "source": "content",
+        "truncated": false
+      },
+      "description": null,
+      "kind": "button",
+      "type": "button",
+      "formId": null,
+      "contains": {
+        "hasText": true,
+        "hasImage": false,
+        "hasSvg": false
+      }
+    }
+  ],
+  "coverage": {
+    "byKind": {
+      "landmark": {
+        "discovered": 2,
+        "extracted": 2,
+        "limit": 100,
+        "truncated": false,
+        "reason": "none"
+      },
+      "heading": {
+        "discovered": 3,
+        "extracted": 3,
+        "limit": 300,
+        "truncated": false,
+        "reason": "none"
+      },
+      "link": {
+        "discovered": 19,
+        "extracted": 19,
+        "limit": 400,
+        "truncated": false,
+        "reason": "none"
+      },
+      "button": {
+        "discovered": 5,
+        "extracted": 5,
+        "limit": 150,
+        "truncated": false,
+        "reason": "none"
+      },
+      "form-control": {
+        "discovered": 6,
+        "extracted": 6,
+        "limit": 120,
+        "truncated": false,
+        "reason": "none"
+      },
+      "form": {
+        "discovered": 1,
+        "extracted": 1,
+        "limit": 30,
+        "truncated": false,
+        "reason": "none"
+      },
+      "widget": {
+        "discovered": 2,
+        "extracted": 2,
+        "limit": 150,
+        "truncated": false,
+        "reason": "none"
+      },
+      "dialog": {
+        "discovered": 1,
+        "extracted": 1,
+        "limit": 20,
+        "truncated": false,
+        "reason": "none"
+      },
+      "container": {
+        "discovered": 9,
+        "extracted": 9,
+        "limit": 150,
+        "truncated": false,
+        "reason": "none"
+      },
+      "frame": {
+        "discovered": 1,
+        "extracted": 1,
+        "limit": 30,
+        "truncated": false,
+        "reason": "none"
+      }
+    },
+    "domNodesVisited": 106,
+    "excluded": {
+      "hiddenSubtrees": 2,
+      "notRendered": 1
+    },
+    "frames": {
+      "found": 1,
+      "inspected": 0
+    },
+    "openShadowRoots": 1,
+    "durationMs": 9,
+    "limitations": [
+      "closed-shadow-roots",
+      "iframe-contents",
+      "canvas-and-media-content",
+      "css-generated-content",
+      "non-semantic-click-targets",
+      "nested-scroll-containers",
+      "display-none-content",
+      "page-text-not-captured"
+    ]
+  },
+  "diagnostics": [
+    {
+      "code": "url-params-redacted",
+      "count": 1,
+      "message": "Secret-looking URL parameter values were replaced with REDACTED."
+    },
+    {
+      "code": "frames-not-inspected",
+      "count": 1,
+      "message": "iframe contents are not inspected."
+    }
+  ]
+}

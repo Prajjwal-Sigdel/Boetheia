@@ -1,0 +1,21 @@
+{
+  "name": "boetheia-extension",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch",
+    "test": "tsc -p tsconfig.test.json && node tests/run-tests.mjs",
+    "test:browser": "tsc -p tsconfig.test.json && node tests/browser.test.mjs"
+  },
+  "allowScripts": {
+    "esbuild@0.25.12": true
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.3.9",
+    "esbuild": "^0.25.12",
+    "typescript": "^5.9.3"
+  }
+}

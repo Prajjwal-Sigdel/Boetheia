@@ -1,0 +1,4926 @@
+{
+  "schemaVersion": "3.0",
+  "raw": {
+    "schemaVersion": "3.0",
+    "layer": "raw",
+    "session": {
+      "documentId": "mx95vqniwnzwzn",
+      "sequence": 4
+    },
+    "capturedAt": "2026-12-04T16:03:55.509Z",
+    "extractor": {
+      "name": "boetheia-inspector",
+      "version": "3.0.0"
+    },
+    "page": {
+      "title": "Repay",
+      "url": "https://repay.prajjwalsigdel.com.np/",
+      "origin": "https://repay.prajjwalsigdel.com.np",
+      "pathname": "/",
+      "lang": "en",
+      "dir": null,
+      "description": "A marketplace concept for people looking to exchange unwanted NTC prepaid balance.",
+      "readyState": "complete",
+      "visibilityState": "visible",
+      "dominantScript": "latin",
+      "canonicalUrl": null,
+      "relLinks": [],
+      "focusedElementId": "e2"
+    },
+    "viewport": {
+      "width": 1920,
+      "height": 937,
+      "scrollX": 0,
+      "scrollY": 0,
+      "documentWidth": 1905,
+      "documentHeight": 5110,
+      "devicePixelRatio": 1
+    },
+    "elements": [
+      {
+        "id": "e1",
+        "order": 0,
+        "parentId": null,
+        "depth": 0,
+        "tag": "header",
+        "role": "banner",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > header",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "c78c10d1"
+        },
+        "geometry": {
+          "box": {
+            "x": 0,
+            "y": 0,
+            "width": 1905,
+            "height": 65
+          },
+          "visibility": "visible",
+          "inViewport": true
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "",
+          "source": "none",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "landmark"
+      },
+      {
+        "id": "e2",
+        "order": 1,
+        "parentId": "e1",
+        "depth": 1,
+        "tag": "a",
+        "role": "link",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > header > div > a",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "a8610bc9"
+        },
+        "geometry": {
+          "box": {
+            "x": 345,
+            "y": 14,
+            "width": 103,
+            "height": 36
+          },
+          "visibility": "visible",
+          "inViewport": true
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": true
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Repay",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "link",
+        "href": "https://repay.prajjwalsigdel.com.np/",
+        "destination": "same-page",
+        "fileType": null,
+        "target": null,
+        "rel": null,
+        "download": false,
+        "contains": {
+          "hasText": true,
+          "hasImage": false,
+          "hasSvg": true
+        }
+      },
+      {
+        "id": "e3",
+        "order": 2,
+        "parentId": "e1",
+        "depth": 1,
+        "tag": "nav",
+        "role": "navigation",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > header > div > nav",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "65ed5605"
+        },
+        "geometry": {
+          "box": {
+            "x": 779,
+            "y": 22,
+            "width": 289,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": true
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "",
+          "source": "none",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "landmark"
+      },
+      {
+        "id": "e4",
+        "order": 3,
+        "parentId": "e3",
+        "depth": 2,
+        "tag": "a",
+        "role": "link",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > header > div > nav > a:nth-of-type(1)",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "a1171b5e"
+        },
+        "geometry": {
+          "box": {
+            "x": 779,
+            "y": 22,
+            "width": 83,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": true
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Marketplace",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "link",
+        "href": "https://repay.prajjwalsigdel.com.np/marketplace",
+        "destination": "internal",
+        "fileType": null,
+        "target": null,
+        "rel": null,
+        "download": false,
+        "contains": {
+          "hasText": true,
+          "hasImage": false,
+          "hasSvg": false
+        }
+      },
+      {
+        "id": "e5",
+        "order": 4,
+        "parentId": "e3",
+        "depth": 2,
+        "tag": "a",
+        "role": "link",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > header > div > nav > a:nth-of-type(2)",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "92891752"
+        },
+        "geometry": {
+          "box": {
+            "x": 894,
+            "y": 22,
+            "width": 90,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": true
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "How It Works",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "link",
+        "href": "https://repay.prajjwalsigdel.com.np/how-it-works",
+        "destination": "internal",
+        "fileType": null,
+        "target": null,
+        "rel": null,
+        "download": false,
+        "contains": {
+          "hasText": true,
+          "hasImage": false,
+          "hasSvg": false
+        }
+      },
+      {
+        "id": "e6",
+        "order": 5,
+        "parentId": "e3",
+        "depth": 2,
+        "tag": "a",
+        "role": "link",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > header > div > nav > a:nth-of-type(3)",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "f4d329be"
+        },
+        "geometry": {
+          "box": {
+            "x": 1016,
+            "y": 22,
+            "width": 52,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": true
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Contact",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "link",
+        "href": "https://repay.prajjwalsigdel.com.np/contact",
+        "destination": "internal",
+        "fileType": null,
+        "target": null,
+        "rel": null,
+        "download": false,
+        "contains": {
+          "hasText": true,
+          "hasImage": false,
+          "hasSvg": false
+        }
+      },
+      {
+        "id": "e7",
+        "order": 6,
+        "parentId": "e1",
+        "depth": 1,
+        "tag": "a",
+        "role": "button",
+        "roleSource": "explicit",
+        "locator": {
+          "selector": "html > body > header > div > div > a",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "8c78d72a"
+        },
+        "geometry": {
+          "box": {
+            "x": 1399,
+            "y": 16,
+            "width": 76,
+            "height": 32
+          },
+          "visibility": "visible",
+          "inViewport": true
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Account",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "button",
+        "type": null,
+        "formId": null,
+        "contains": {
+          "hasText": true,
+          "hasImage": false,
+          "hasSvg": false
+        }
+      },
+      {
+        "id": "e8",
+        "order": 7,
+        "parentId": "e1",
+        "depth": 1,
+        "tag": "button",
+        "role": "button",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > header > div > div > button",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "d24be981"
+        },
+        "geometry": {
+          "box": {
+            "x": 1487,
+            "y": 16,
+            "width": 73,
+            "height": 32
+          },
+          "visibility": "visible",
+          "inViewport": true
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Log out",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "button",
+        "type": "button",
+        "formId": null,
+        "contains": {
+          "hasText": true,
+          "hasImage": false,
+          "hasSvg": false
+        }
+      },
+      {
+        "id": "e69",
+        "order": 8,
+        "parentId": null,
+        "depth": 0,
+        "tag": "main",
+        "role": "main",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "5a36fe1e"
+        },
+        "geometry": {
+          "box": {
+            "x": 0,
+            "y": 65,
+            "width": 1905,
+            "height": 4759
+          },
+          "visibility": "visible",
+          "inViewport": true
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "",
+          "source": "none",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "landmark"
+      },
+      {
+        "id": "e70",
+        "order": 9,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h1",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > h1",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "b81f8d1c"
+        },
+        "geometry": {
+          "box": {
+            "x": 345,
+            "y": 258,
+            "width": 576,
+            "height": 180
+          },
+          "visibility": "visible",
+          "inViewport": true
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Your unwanted balance. Someone else's opportunity.",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 1
+      },
+      {
+        "id": "e71",
+        "order": 10,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "a",
+        "role": "button",
+        "roleSource": "explicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(1)",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "1e86c98b"
+        },
+        "geometry": {
+          "box": {
+            "x": 345,
+            "y": 586,
+            "width": 189,
+            "height": 36
+          },
+          "visibility": "visible",
+          "inViewport": true
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Explore Marketplace",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "button",
+        "type": null,
+        "formId": null,
+        "contains": {
+          "hasText": true,
+          "hasImage": false,
+          "hasSvg": true
+        }
+      },
+      {
+        "id": "e72",
+        "order": 11,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "a",
+        "role": "button",
+        "roleSource": "explicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(2)",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "6407da60"
+        },
+        "geometry": {
+          "box": {
+            "x": 546,
+            "y": 586,
+            "width": 112,
+            "height": 36
+          },
+          "visibility": "visible",
+          "inViewport": true
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "How It Works",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "button",
+        "type": null,
+        "formId": null,
+        "contains": {
+          "hasText": true,
+          "hasImage": false,
+          "hasSvg": false
+        }
+      },
+      {
+        "id": "e73",
+        "order": 12,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h2",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(2) > div > div:nth-of-type(1) > h2",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "16f2c496"
+        },
+        "geometry": {
+          "box": {
+            "x": 617,
+            "y": 954,
+            "width": 672,
+            "height": 40
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "A small mistake. Money left unused.",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 2
+      },
+      {
+        "id": "e74",
+        "order": 13,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "12036b01"
+        },
+        "geometry": {
+          "box": {
+            "x": 369,
+            "y": 1226,
+            "width": 341,
+            "height": 28
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Accidental recharges",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e75",
+        "order": 14,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "0f997bc5"
+        },
+        "geometry": {
+          "box": {
+            "x": 782,
+            "y": 1226,
+            "width": 341,
+            "height": 28
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Unused balance",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e76",
+        "order": 15,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > div > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "1be13ffb"
+        },
+        "geometry": {
+          "box": {
+            "x": 1195,
+            "y": 1226,
+            "width": 341,
+            "height": 28
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Finding someone interested",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e77",
+        "order": 16,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h2",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(3) > div > div:nth-of-type(1) > h2",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "c05c8cbc"
+        },
+        "geometry": {
+          "box": {
+            "x": 617,
+            "y": 1623,
+            "width": 672,
+            "height": 40
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Three steps to find a match",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 2
+      },
+      {
+        "id": "e78",
+        "order": 17,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(3) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div:nth-of-type(2) > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "65437116"
+        },
+        "geometry": {
+          "box": {
+            "x": 377,
+            "y": 1915,
+            "width": 325,
+            "height": 28
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Create a listing",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e79",
+        "order": 18,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(3) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div:nth-of-type(2) > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "a4a3cfec"
+        },
+        "geometry": {
+          "box": {
+            "x": 790,
+            "y": 1915,
+            "width": 325,
+            "height": 28
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Find a match",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e80",
+        "order": 19,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(3) > div > div:nth-of-type(2) > div:nth-of-type(3) > div > div:nth-of-type(2) > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "cfbf276a"
+        },
+        "geometry": {
+          "box": {
+            "x": 1203,
+            "y": 1915,
+            "width": 325,
+            "height": 28
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Connect and arrange",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e81",
+        "order": 20,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h2",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(4) > div > div:nth-of-type(1) > h2",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "18696977"
+        },
+        "geometry": {
+          "box": {
+            "x": 617,
+            "y": 2388,
+            "width": 672,
+            "height": 40
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Useful for both sides",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 2
+      },
+      {
+        "id": "e82",
+        "order": 21,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(1) > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "8dca3c6c"
+        },
+        "geometry": {
+          "box": {
+            "x": 377,
+            "y": 2648,
+            "width": 532,
+            "height": 32
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Have extra balance?",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e83",
+        "order": 22,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "a8274735"
+        },
+        "geometry": {
+          "box": {
+            "x": 433,
+            "y": 2752,
+            "width": 458,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Put excess balance to use",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e84",
+        "order": 23,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "01306c8c"
+        },
+        "geometry": {
+          "box": {
+            "x": 433,
+            "y": 2820,
+            "width": 476,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Reach interested people",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e85",
+        "order": 24,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "bcebbf79"
+        },
+        "geometry": {
+          "box": {
+            "x": 433,
+            "y": 2912,
+            "width": 476,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Choose your own offer",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e86",
+        "order": 25,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(1) > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "b0e62609"
+        },
+        "geometry": {
+          "box": {
+            "x": 997,
+            "y": 2648,
+            "width": 532,
+            "height": 32
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Looking for NTC balance?",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e87",
+        "order": 26,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2) > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "b437bf3f"
+        },
+        "geometry": {
+          "box": {
+            "x": 1053,
+            "y": 2732,
+            "width": 476,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Browse available offers",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e88",
+        "order": 27,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div:nth-of-type(2) > div:nth-of-type(2) > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "f4114d9f"
+        },
+        "geometry": {
+          "box": {
+            "x": 1053,
+            "y": 2824,
+            "width": 424,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Compare asking prices",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e89",
+        "order": 28,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(4) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > div > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(2) > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "c9eff890"
+        },
+        "geometry": {
+          "box": {
+            "x": 1053,
+            "y": 2892,
+            "width": 402,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Make your own decision",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e90",
+        "order": 29,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h2",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(5) > div > div:nth-of-type(1) > h2",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "e5e85de4"
+        },
+        "geometry": {
+          "box": {
+            "x": 617,
+            "y": 3325,
+            "width": 672,
+            "height": 40
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Know what you're agreeing to",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 2
+      },
+      {
+        "id": "e91",
+        "order": 30,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(5) > div > div:nth-of-type(2) > div:nth-of-type(1) > div > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "6bad5ed3"
+        },
+        "geometry": {
+          "box": {
+            "x": 369,
+            "y": 3593,
+            "width": 341,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Connects buyers and sellers",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e92",
+        "order": 31,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(5) > div > div:nth-of-type(2) > div:nth-of-type(2) > div > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "7764bbce"
+        },
+        "geometry": {
+          "box": {
+            "x": 782,
+            "y": 3593,
+            "width": 341,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Transparent listings",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e93",
+        "order": 32,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(5) > div > div:nth-of-type(2) > div:nth-of-type(3) > div > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "bd404869"
+        },
+        "geometry": {
+          "box": {
+            "x": 1195,
+            "y": 3593,
+            "width": 341,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Direct arrangements",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e94",
+        "order": 33,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(5) > div > div:nth-of-type(3) > div:nth-of-type(1) > div > div > div > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "1f7b3f6b"
+        },
+        "geometry": {
+          "box": {
+            "x": 409,
+            "y": 3833,
+            "width": 500,
+            "height": 28
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "What BalanceBack does not do",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e95",
+        "order": 34,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(5) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > div > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "6500f9e3"
+        },
+        "geometry": {
+          "box": {
+            "x": 1029,
+            "y": 3833,
+            "width": 493,
+            "height": 28
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Before arranging an exchange",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e96",
+        "order": 35,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "ul",
+        "role": "list",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(5) > div > div:nth-of-type(3) > div:nth-of-type(2) > div > div > div > ul",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "cd444e13"
+        },
+        "geometry": {
+          "box": {
+            "x": 1029,
+            "y": 3877,
+            "width": 493,
+            "height": 132
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "",
+          "source": "none",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "container",
+        "itemCount": 4,
+        "table": null,
+        "live": null
+      },
+      {
+        "id": "e97",
+        "order": 36,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "h2",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(6) > div > div > div:nth-of-type(3) > h2",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "8d9b08f2"
+        },
+        "geometry": {
+          "box": {
+            "x": 617,
+            "y": 4403,
+            "width": 672,
+            "height": 96
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Your balance. A better opportunity.",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 2
+      },
+      {
+        "id": "e98",
+        "order": 37,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "a",
+        "role": "button",
+        "roleSource": "explicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a:nth-of-type(1)",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "1e86c98b"
+        },
+        "geometry": {
+          "box": {
+            "x": 803,
+            "y": 4611,
+            "width": 189,
+            "height": 36
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Explore Marketplace",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "button",
+        "type": null,
+        "formId": null,
+        "contains": {
+          "hasText": true,
+          "hasImage": false,
+          "hasSvg": true
+        }
+      },
+      {
+        "id": "e99",
+        "order": 38,
+        "parentId": "e69",
+        "depth": 1,
+        "tag": "a",
+        "role": "button",
+        "roleSource": "explicit",
+        "locator": {
+          "selector": "html > body > main > section:nth-of-type(6) > div > div > div:nth-of-type(3) > div:nth-of-type(2) > a:nth-of-type(2)",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "9e3bfef8"
+        },
+        "geometry": {
+          "box": {
+            "x": 1004,
+            "y": 4611,
+            "width": 98,
+            "height": 36
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Get Started",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "button",
+        "type": null,
+        "formId": null,
+        "contains": {
+          "hasText": true,
+          "hasImage": false,
+          "hasSvg": false
+        }
+      },
+      {
+        "id": "e40",
+        "order": 39,
+        "parentId": null,
+        "depth": 0,
+        "tag": "footer",
+        "role": "contentinfo",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > footer",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "06a1b320"
+        },
+        "geometry": {
+          "box": {
+            "x": 0,
+            "y": 4824,
+            "width": 1905,
+            "height": 286
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "",
+          "source": "none",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "landmark"
+      },
+      {
+        "id": "e41",
+        "order": 40,
+        "parentId": "e40",
+        "depth": 1,
+        "tag": "a",
+        "role": "link",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > footer > div > div:nth-of-type(1) > div:nth-of-type(1) > a",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "ab4abde7"
+        },
+        "geometry": {
+          "box": {
+            "x": 345,
+            "y": 4873,
+            "width": 280,
+            "height": 36
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "BalanceBack",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "link",
+        "href": "https://repay.prajjwalsigdel.com.np/",
+        "destination": "same-page",
+        "fileType": null,
+        "target": null,
+        "rel": null,
+        "download": false,
+        "contains": {
+          "hasText": true,
+          "hasImage": false,
+          "hasSvg": true
+        }
+      },
+      {
+        "id": "e42",
+        "order": 41,
+        "parentId": "e40",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "5ec1b736"
+        },
+        "geometry": {
+          "box": {
+            "x": 657,
+            "y": 4873,
+            "width": 280,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Explore",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e43",
+        "order": 42,
+        "parentId": "e40",
+        "depth": 1,
+        "tag": "ul",
+        "role": "list",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > ul",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "cd444e13"
+        },
+        "geometry": {
+          "box": {
+            "x": 657,
+            "y": 4905,
+            "width": 280,
+            "height": 48
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "",
+          "source": "none",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "container",
+        "itemCount": 2,
+        "table": null,
+        "live": null
+      },
+      {
+        "id": "e44",
+        "order": 43,
+        "parentId": "e43",
+        "depth": 2,
+        "tag": "a",
+        "role": "link",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "a1171b5e"
+        },
+        "geometry": {
+          "box": {
+            "x": 657,
+            "y": 4905,
+            "width": 81,
+            "height": 19
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Marketplace",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "link",
+        "href": "https://repay.prajjwalsigdel.com.np/marketplace",
+        "destination": "internal",
+        "fileType": null,
+        "target": null,
+        "rel": null,
+        "download": false,
+        "contains": {
+          "hasText": true,
+          "hasImage": false,
+          "hasSvg": false
+        }
+      },
+      {
+        "id": "e45",
+        "order": 44,
+        "parentId": "e43",
+        "depth": 2,
+        "tag": "a",
+        "role": "link",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > footer > div > div:nth-of-type(1) > div:nth-of-type(2) > ul > li:nth-of-type(2) > a",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "92891752"
+        },
+        "geometry": {
+          "box": {
+            "x": 657,
+            "y": 4933,
+            "width": 88,
+            "height": 19
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "How It Works",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "link",
+        "href": "https://repay.prajjwalsigdel.com.np/how-it-works",
+        "destination": "internal",
+        "fileType": null,
+        "target": null,
+        "rel": null,
+        "download": false,
+        "contains": {
+          "hasText": true,
+          "hasImage": false,
+          "hasSvg": false
+        }
+      },
+      {
+        "id": "e46",
+        "order": 45,
+        "parentId": "e40",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > footer > div > div:nth-of-type(1) > div:nth-of-type(3) > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "47c23956"
+        },
+        "geometry": {
+          "box": {
+            "x": 969,
+            "y": 4873,
+            "width": 280,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Account",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e47",
+        "order": 46,
+        "parentId": "e40",
+        "depth": 1,
+        "tag": "ul",
+        "role": "list",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > footer > div > div:nth-of-type(1) > div:nth-of-type(3) > ul",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "cd444e13"
+        },
+        "geometry": {
+          "box": {
+            "x": 969,
+            "y": 4905,
+            "width": 280,
+            "height": 48
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "",
+          "source": "none",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "container",
+        "itemCount": 2,
+        "table": null,
+        "live": null
+      },
+      {
+        "id": "e48",
+        "order": 47,
+        "parentId": "e47",
+        "depth": 2,
+        "tag": "a",
+        "role": "link",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > footer > div > div:nth-of-type(1) > div:nth-of-type(3) > ul > li:nth-of-type(1) > a",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "9652cc46"
+        },
+        "geometry": {
+          "box": {
+            "x": 969,
+            "y": 4905,
+            "width": 37,
+            "height": 19
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Login",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "link",
+        "href": "https://repay.prajjwalsigdel.com.np/login",
+        "destination": "internal",
+        "fileType": null,
+        "target": null,
+        "rel": null,
+        "download": false,
+        "contains": {
+          "hasText": true,
+          "hasImage": false,
+          "hasSvg": false
+        }
+      },
+      {
+        "id": "e49",
+        "order": 48,
+        "parentId": "e47",
+        "depth": 2,
+        "tag": "a",
+        "role": "link",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > footer > div > div:nth-of-type(1) > div:nth-of-type(3) > ul > li:nth-of-type(2) > a",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "f9c72cb9"
+        },
+        "geometry": {
+          "box": {
+            "x": 969,
+            "y": 4933,
+            "width": 75,
+            "height": 19
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Get Started",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "link",
+        "href": "https://repay.prajjwalsigdel.com.np/signup",
+        "destination": "internal",
+        "fileType": null,
+        "target": null,
+        "rel": null,
+        "download": false,
+        "contains": {
+          "hasText": true,
+          "hasImage": false,
+          "hasSvg": false
+        }
+      },
+      {
+        "id": "e50",
+        "order": 49,
+        "parentId": "e40",
+        "depth": 1,
+        "tag": "h3",
+        "role": "heading",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > footer > div > div:nth-of-type(1) > div:nth-of-type(4) > h3",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "f0001ba6"
+        },
+        "geometry": {
+          "box": {
+            "x": 1281,
+            "y": 4873,
+            "width": 280,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Support",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "heading",
+        "level": 3
+      },
+      {
+        "id": "e51",
+        "order": 50,
+        "parentId": "e40",
+        "depth": 1,
+        "tag": "ul",
+        "role": "list",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > footer > div > div:nth-of-type(1) > div:nth-of-type(4) > ul",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "cd444e13"
+        },
+        "geometry": {
+          "box": {
+            "x": 1281,
+            "y": 4905,
+            "width": 280,
+            "height": 20
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "",
+          "source": "none",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "container",
+        "itemCount": 1,
+        "table": null,
+        "live": null
+      },
+      {
+        "id": "e52",
+        "order": 51,
+        "parentId": "e51",
+        "depth": 2,
+        "tag": "a",
+        "role": "link",
+        "roleSource": "implicit",
+        "locator": {
+          "selector": "html > body > footer > div > div:nth-of-type(1) > div:nth-of-type(4) > ul > li > a",
+          "domId": null,
+          "inShadowRoot": false,
+          "fingerprint": "a69cc722"
+        },
+        "geometry": {
+          "box": {
+            "x": 1281,
+            "y": 4905,
+            "width": 71,
+            "height": 19
+          },
+          "visibility": "visible",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "Contact Us",
+          "source": "content",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "link",
+        "href": "https://repay.prajjwalsigdel.com.np/contact",
+        "destination": "internal",
+        "fileType": null,
+        "target": null,
+        "rel": null,
+        "download": false,
+        "contains": {
+          "hasText": true,
+          "hasImage": false,
+          "hasSvg": false
+        }
+      },
+      {
+        "id": "e53",
+        "order": 52,
+        "parentId": null,
+        "depth": 0,
+        "tag": "div",
+        "role": "alert",
+        "roleSource": "explicit",
+        "locator": {
+          "selector": "#__next-route-announcer__",
+          "domId": "__next-route-announcer__",
+          "inShadowRoot": true,
+          "fingerprint": "fa75af4b"
+        },
+        "geometry": {
+          "box": {
+            "x": -1,
+            "y": -1,
+            "width": 1,
+            "height": 1
+          },
+          "visibility": "clipped",
+          "inViewport": false
+        },
+        "states": {
+          "disabled": false,
+          "expanded": null,
+          "selected": null,
+          "pressed": null,
+          "checked": null,
+          "current": null,
+          "required": false,
+          "readOnly": false,
+          "invalid": false,
+          "busy": false,
+          "hasPopup": null,
+          "focused": false
+        },
+        "relations": {
+          "controlsDomIds": [],
+          "controls": []
+        },
+        "name": {
+          "text": "",
+          "source": "none",
+          "truncated": false
+        },
+        "description": null,
+        "kind": "container",
+        "itemCount": null,
+        "table": null,
+        "live": "assertive"
+      }
+    ],
+    "coverage": {
+      "byKind": {
+        "landmark": {
+          "discovered": 4,
+          "extracted": 4,
+          "limit": 100,
+          "truncated": false,
+          "reason": "none"
+        },
+        "heading": {
+          "discovered": 28,
+          "extracted": 28,
+          "limit": 300,
+          "truncated": false,
+          "reason": "none"
+        },
+        "link": {
+          "discovered": 10,
+          "extracted": 10,
+          "limit": 400,
+          "truncated": false,
+          "reason": "none"
+        },
+        "button": {
+          "discovered": 6,
+          "extracted": 6,
+          "limit": 150,
+          "truncated": false,
+          "reason": "none"
+        },
+        "form-control": {
+          "discovered": 0,
+          "extracted": 0,
+          "limit": 120,
+          "truncated": false,
+          "reason": "none"
+        },
+        "form": {
+          "discovered": 0,
+          "extracted": 0,
+          "limit": 30,
+          "truncated": false,
+          "reason": "none"
+        },
+        "widget": {
+          "discovered": 0,
+          "extracted": 0,
+          "limit": 150,
+          "truncated": false,
+          "reason": "none"
+        },
+        "dialog": {
+          "discovered": 0,
+          "extracted": 0,
+          "limit": 20,
+          "truncated": false,
+          "reason": "none"
+        },
+        "container": {
+          "discovered": 5,
+          "extracted": 5,
+          "limit": 150,
+          "truncated": false,
+          "reason": "none"
+        },
+        "frame": {
+          "discovered": 0,
+          "extracted": 0,
+          "limit": 30,
+          "truncated": false,
+          "reason": "none"
+        }
+      },
+      "domNodesVisited": 315,
+      "excluded": {
+        "hiddenSubtrees": 31,
+        "notRendered": 1
+      },
+      "frames": {
+        "found": 0,
+        "inspected": 0
+      },
+      "openShadowRoots": 1,
+      "durationMs": 18,
+      "limitations": [
+        "closed-shadow-roots",
+        "iframe-contents",
+        "canvas-and-media-content",
+        "css-generated-content",
+        "non-semantic-click-targets",
+        "nested-scroll-containers",
+        "display-none-content",
+        "page-text-not-captured"
+      ]
+    },
+    "diagnostics": []
+  },
+  "structure": {
+    "schemaVersion": "3.0",
+    "layer": "structure",
+    "derivedFrom": {
+      "documentId": "mx95vqniwnzwzn",
+      "sequence": 4,
+      "capturedAt": "2026-12-04T16:03:55.509Z"
+    },
+    "containment": {
+      "roots": [
+        "e1",
+        "e69",
+        "e40",
+        "e53"
+      ],
+      "children": {
+        "e1": [
+          "e2",
+          "e3",
+          "e7",
+          "e8"
+        ],
+        "e3": [
+          "e4",
+          "e5",
+          "e6"
+        ],
+        "e69": [
+          "e70",
+          "e71",
+          "e72",
+          "e73",
+          "e74",
+          "e75",
+          "e76",
+          "e77",
+          "e78",
+          "e79",
+          "e80",
+          "e81",
+          "e82",
+          "e83",
+          "e84",
+          "e85",
+          "e86",
+          "e87",
+          "e88",
+          "e89",
+          "e90",
+          "e91",
+          "e92",
+          "e93",
+          "e94",
+          "e95",
+          "e96",
+          "e97",
+          "e98",
+          "e99"
+        ],
+        "e40": [
+          "e41",
+          "e42",
+          "e43",
+          "e46",
+          "e47",
+          "e50",
+          "e51"
+        ],
+        "e43": [
+          "e44",
+          "e45"
+        ],
+        "e47": [
+          "e48",
+          "e49"
+        ],
+        "e51": [
+          "e52"
+        ]
+      }
+    },
+    "sections": [
+      {
+        "kind": "page",
+        "title": "Repay",
+        "level": null,
+        "headingId": null,
+        "scopeElementId": null,
+        "parentId": null,
+        "firstOrder": 0,
+        "id": "s0",
+        "childIds": [
+          "s1",
+          "s3",
+          "s29"
+        ],
+        "elementIds": [
+          "e53"
+        ]
+      },
+      {
+        "kind": "landmark",
+        "title": "[banner]",
+        "level": null,
+        "headingId": null,
+        "scopeElementId": "e1",
+        "parentId": "s0",
+        "firstOrder": 0,
+        "id": "s1",
+        "childIds": [
+          "s2"
+        ],
+        "elementIds": [
+          "e2",
+          "e7",
+          "e8"
+        ]
+      },
+      {
+        "kind": "landmark",
+        "title": "[navigation]",
+        "level": null,
+        "headingId": null,
+        "scopeElementId": "e3",
+        "parentId": "s1",
+        "firstOrder": 2,
+        "id": "s2",
+        "childIds": [],
+        "elementIds": [
+          "e4",
+          "e5",
+          "e6"
+        ]
+      },
+      {
+        "kind": "landmark",
+        "title": "[main]",
+        "level": null,
+        "headingId": null,
+        "scopeElementId": "e69",
+        "parentId": "s0",
+        "firstOrder": 8,
+        "id": "s3",
+        "childIds": [
+          "s4"
+        ],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Your unwanted balance. Someone else's opportunity.",
+        "level": 1,
+        "headingId": "e70",
+        "scopeElementId": null,
+        "parentId": "s3",
+        "firstOrder": 9,
+        "id": "s4",
+        "childIds": [
+          "s5",
+          "s9",
+          "s13",
+          "s22",
+          "s28"
+        ],
+        "elementIds": [
+          "e71",
+          "e72"
+        ]
+      },
+      {
+        "kind": "heading",
+        "title": "A small mistake. Money left unused.",
+        "level": 2,
+        "headingId": "e73",
+        "scopeElementId": null,
+        "parentId": "s4",
+        "firstOrder": 12,
+        "id": "s5",
+        "childIds": [
+          "s6",
+          "s7",
+          "s8"
+        ],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Accidental recharges",
+        "level": 3,
+        "headingId": "e74",
+        "scopeElementId": null,
+        "parentId": "s5",
+        "firstOrder": 13,
+        "id": "s6",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Unused balance",
+        "level": 3,
+        "headingId": "e75",
+        "scopeElementId": null,
+        "parentId": "s5",
+        "firstOrder": 14,
+        "id": "s7",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Finding someone interested",
+        "level": 3,
+        "headingId": "e76",
+        "scopeElementId": null,
+        "parentId": "s5",
+        "firstOrder": 15,
+        "id": "s8",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Three steps to find a match",
+        "level": 2,
+        "headingId": "e77",
+        "scopeElementId": null,
+        "parentId": "s4",
+        "firstOrder": 16,
+        "id": "s9",
+        "childIds": [
+          "s10",
+          "s11",
+          "s12"
+        ],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Create a listing",
+        "level": 3,
+        "headingId": "e78",
+        "scopeElementId": null,
+        "parentId": "s9",
+        "firstOrder": 17,
+        "id": "s10",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Find a match",
+        "level": 3,
+        "headingId": "e79",
+        "scopeElementId": null,
+        "parentId": "s9",
+        "firstOrder": 18,
+        "id": "s11",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Connect and arrange",
+        "level": 3,
+        "headingId": "e80",
+        "scopeElementId": null,
+        "parentId": "s9",
+        "firstOrder": 19,
+        "id": "s12",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Useful for both sides",
+        "level": 2,
+        "headingId": "e81",
+        "scopeElementId": null,
+        "parentId": "s4",
+        "firstOrder": 20,
+        "id": "s13",
+        "childIds": [
+          "s14",
+          "s15",
+          "s16",
+          "s17",
+          "s18",
+          "s19",
+          "s20",
+          "s21"
+        ],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Have extra balance?",
+        "level": 3,
+        "headingId": "e82",
+        "scopeElementId": null,
+        "parentId": "s13",
+        "firstOrder": 21,
+        "id": "s14",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Put excess balance to use",
+        "level": 3,
+        "headingId": "e83",
+        "scopeElementId": null,
+        "parentId": "s13",
+        "firstOrder": 22,
+        "id": "s15",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Reach interested people",
+        "level": 3,
+        "headingId": "e84",
+        "scopeElementId": null,
+        "parentId": "s13",
+        "firstOrder": 23,
+        "id": "s16",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Choose your own offer",
+        "level": 3,
+        "headingId": "e85",
+        "scopeElementId": null,
+        "parentId": "s13",
+        "firstOrder": 24,
+        "id": "s17",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Looking for NTC balance?",
+        "level": 3,
+        "headingId": "e86",
+        "scopeElementId": null,
+        "parentId": "s13",
+        "firstOrder": 25,
+        "id": "s18",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Browse available offers",
+        "level": 3,
+        "headingId": "e87",
+        "scopeElementId": null,
+        "parentId": "s13",
+        "firstOrder": 26,
+        "id": "s19",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Compare asking prices",
+        "level": 3,
+        "headingId": "e88",
+        "scopeElementId": null,
+        "parentId": "s13",
+        "firstOrder": 27,
+        "id": "s20",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Make your own decision",
+        "level": 3,
+        "headingId": "e89",
+        "scopeElementId": null,
+        "parentId": "s13",
+        "firstOrder": 28,
+        "id": "s21",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Know what you're agreeing to",
+        "level": 2,
+        "headingId": "e90",
+        "scopeElementId": null,
+        "parentId": "s4",
+        "firstOrder": 29,
+        "id": "s22",
+        "childIds": [
+          "s23",
+          "s24",
+          "s25",
+          "s26",
+          "s27"
+        ],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Connects buyers and sellers",
+        "level": 3,
+        "headingId": "e91",
+        "scopeElementId": null,
+        "parentId": "s22",
+        "firstOrder": 30,
+        "id": "s23",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Transparent listings",
+        "level": 3,
+        "headingId": "e92",
+        "scopeElementId": null,
+        "parentId": "s22",
+        "firstOrder": 31,
+        "id": "s24",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Direct arrangements",
+        "level": 3,
+        "headingId": "e93",
+        "scopeElementId": null,
+        "parentId": "s22",
+        "firstOrder": 32,
+        "id": "s25",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "What BalanceBack does not do",
+        "level": 3,
+        "headingId": "e94",
+        "scopeElementId": null,
+        "parentId": "s22",
+        "firstOrder": 33,
+        "id": "s26",
+        "childIds": [],
+        "elementIds": []
+      },
+      {
+        "kind": "heading",
+        "title": "Before arranging an exchange",
+        "level": 3,
+        "headingId": "e95",
+        "scopeElementId": null,
+        "parentId": "s22",
+        "firstOrder": 34,
+        "id": "s27",
+        "childIds": [],
+        "elementIds": [
+          "e96"
+        ]
+      },
+      {
+        "kind": "heading",
+        "title": "Your balance. A better opportunity.",
+        "level": 2,
+        "headingId": "e97",
+        "scopeElementId": null,
+        "parentId": "s4",
+        "firstOrder": 36,
+        "id": "s28",
+        "childIds": [],
+        "elementIds": [
+          "e98",
+          "e99"
+        ]
+      },
+      {
+        "kind": "landmark",
+        "title": "[contentinfo]",
+        "level": null,
+        "headingId": null,
+        "scopeElementId": "e40",
+        "parentId": "s0",
+        "firstOrder": 39,
+        "id": "s29",
+        "childIds": [
+          "s30",
+          "s31",
+          "s32"
+        ],
+        "elementIds": [
+          "e41"
+        ]
+      },
+      {
+        "kind": "heading",
+        "title": "Explore",
+        "level": 3,
+        "headingId": "e42",
+        "scopeElementId": null,
+        "parentId": "s29",
+        "firstOrder": 41,
+        "id": "s30",
+        "childIds": [],
+        "elementIds": [
+          "e43",
+          "e44",
+          "e45"
+        ]
+      },
+      {
+        "kind": "heading",
+        "title": "Account",
+        "level": 3,
+        "headingId": "e46",
+        "scopeElementId": null,
+        "parentId": "s29",
+        "firstOrder": 45,
+        "id": "s31",
+        "childIds": [],
+        "elementIds": [
+          "e47",
+          "e48",
+          "e49"
+        ]
+      },
+      {
+        "kind": "heading",
+        "title": "Support",
+        "level": 3,
+        "headingId": "e50",
+        "scopeElementId": null,
+        "parentId": "s29",
+        "firstOrder": 49,
+        "id": "s32",
+        "childIds": [],
+        "elementIds": [
+          "e51",
+          "e52"
+        ]
+      }
+    ],
+    "elementContext": {
+      "e1": {
+        "sectionId": "s1",
+        "sectionPath": [
+          "[banner]"
+        ],
+        "landmarkId": null,
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e2": {
+        "sectionId": "s1",
+        "sectionPath": [
+          "[banner]"
+        ],
+        "landmarkId": "e1",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e3": {
+        "sectionId": "s2",
+        "sectionPath": [
+          "[banner]",
+          "[navigation]"
+        ],
+        "landmarkId": "e1",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e4": {
+        "sectionId": "s2",
+        "sectionPath": [
+          "[banner]",
+          "[navigation]"
+        ],
+        "landmarkId": "e3",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e5": {
+        "sectionId": "s2",
+        "sectionPath": [
+          "[banner]",
+          "[navigation]"
+        ],
+        "landmarkId": "e3",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e6": {
+        "sectionId": "s2",
+        "sectionPath": [
+          "[banner]",
+          "[navigation]"
+        ],
+        "landmarkId": "e3",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e7": {
+        "sectionId": "s1",
+        "sectionPath": [
+          "[banner]"
+        ],
+        "landmarkId": "e1",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e8": {
+        "sectionId": "s1",
+        "sectionPath": [
+          "[banner]"
+        ],
+        "landmarkId": "e1",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e69": {
+        "sectionId": "s3",
+        "sectionPath": [
+          "[main]"
+        ],
+        "landmarkId": null,
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e70": {
+        "sectionId": "s4",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity."
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e71": {
+        "sectionId": "s4",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity."
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e72": {
+        "sectionId": "s4",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity."
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e73": {
+        "sectionId": "s5",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "A small mistake. Money left unused."
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e74": {
+        "sectionId": "s6",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "A small mistake. Money left unused.",
+          "Accidental recharges"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e75": {
+        "sectionId": "s7",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "A small mistake. Money left unused.",
+          "Unused balance"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e76": {
+        "sectionId": "s8",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "A small mistake. Money left unused.",
+          "Finding someone interested"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e77": {
+        "sectionId": "s9",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Three steps to find a match"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e78": {
+        "sectionId": "s10",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Three steps to find a match",
+          "Create a listing"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e79": {
+        "sectionId": "s11",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Three steps to find a match",
+          "Find a match"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e80": {
+        "sectionId": "s12",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Three steps to find a match",
+          "Connect and arrange"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e81": {
+        "sectionId": "s13",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Useful for both sides"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e82": {
+        "sectionId": "s14",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Useful for both sides",
+          "Have extra balance?"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e83": {
+        "sectionId": "s15",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Useful for both sides",
+          "Put excess balance to use"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e84": {
+        "sectionId": "s16",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Useful for both sides",
+          "Reach interested people"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e85": {
+        "sectionId": "s17",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Useful for both sides",
+          "Choose your own offer"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e86": {
+        "sectionId": "s18",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Useful for both sides",
+          "Looking for NTC balance?"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e87": {
+        "sectionId": "s19",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Useful for both sides",
+          "Browse available offers"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e88": {
+        "sectionId": "s20",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Useful for both sides",
+          "Compare asking prices"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e89": {
+        "sectionId": "s21",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Useful for both sides",
+          "Make your own decision"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e90": {
+        "sectionId": "s22",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Know what you're agreeing to"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e91": {
+        "sectionId": "s23",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Know what you're agreeing to",
+          "Connects buyers and sellers"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e92": {
+        "sectionId": "s24",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Know what you're agreeing to",
+          "Transparent listings"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e93": {
+        "sectionId": "s25",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Know what you're agreeing to",
+          "Direct arrangements"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e94": {
+        "sectionId": "s26",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Know what you're agreeing to",
+          "What BalanceBack does not do"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e95": {
+        "sectionId": "s27",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Know what you're agreeing to",
+          "Before arranging an exchange"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e96": {
+        "sectionId": "s27",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Know what you're agreeing to",
+          "Before arranging an exchange"
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e97": {
+        "sectionId": "s28",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Your balance. A better opportunity."
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e98": {
+        "sectionId": "s28",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Your balance. A better opportunity."
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e99": {
+        "sectionId": "s28",
+        "sectionPath": [
+          "[main]",
+          "Your unwanted balance. Someone else's opportunity.",
+          "Your balance. A better opportunity."
+        ],
+        "landmarkId": "e69",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e40": {
+        "sectionId": "s29",
+        "sectionPath": [
+          "[contentinfo]"
+        ],
+        "landmarkId": null,
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e41": {
+        "sectionId": "s29",
+        "sectionPath": [
+          "[contentinfo]"
+        ],
+        "landmarkId": "e40",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e42": {
+        "sectionId": "s30",
+        "sectionPath": [
+          "[contentinfo]",
+          "Explore"
+        ],
+        "landmarkId": "e40",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e43": {
+        "sectionId": "s30",
+        "sectionPath": [
+          "[contentinfo]",
+          "Explore"
+        ],
+        "landmarkId": "e40",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e44": {
+        "sectionId": "s30",
+        "sectionPath": [
+          "[contentinfo]",
+          "Explore"
+        ],
+        "landmarkId": "e40",
+        "dialogId": null,
+        "formId": null,
+        "containerId": "e43"
+      },
+      "e45": {
+        "sectionId": "s30",
+        "sectionPath": [
+          "[contentinfo]",
+          "Explore"
+        ],
+        "landmarkId": "e40",
+        "dialogId": null,
+        "formId": null,
+        "containerId": "e43"
+      },
+      "e46": {
+        "sectionId": "s31",
+        "sectionPath": [
+          "[contentinfo]",
+          "Account"
+        ],
+        "landmarkId": "e40",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e47": {
+        "sectionId": "s31",
+        "sectionPath": [
+          "[contentinfo]",
+          "Account"
+        ],
+        "landmarkId": "e40",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e48": {
+        "sectionId": "s31",
+        "sectionPath": [
+          "[contentinfo]",
+          "Account"
+        ],
+        "landmarkId": "e40",
+        "dialogId": null,
+        "formId": null,
+        "containerId": "e47"
+      },
+      "e49": {
+        "sectionId": "s31",
+        "sectionPath": [
+          "[contentinfo]",
+          "Account"
+        ],
+        "landmarkId": "e40",
+        "dialogId": null,
+        "formId": null,
+        "containerId": "e47"
+      },
+      "e50": {
+        "sectionId": "s32",
+        "sectionPath": [
+          "[contentinfo]",
+          "Support"
+        ],
+        "landmarkId": "e40",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e51": {
+        "sectionId": "s32",
+        "sectionPath": [
+          "[contentinfo]",
+          "Support"
+        ],
+        "landmarkId": "e40",
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      },
+      "e52": {
+        "sectionId": "s32",
+        "sectionPath": [
+          "[contentinfo]",
+          "Support"
+        ],
+        "landmarkId": "e40",
+        "dialogId": null,
+        "formId": null,
+        "containerId": "e51"
+      },
+      "e53": {
+        "sectionId": "s0",
+        "sectionPath": [],
+        "landmarkId": null,
+        "dialogId": null,
+        "formId": null,
+        "containerId": null
+      }
+    },
+    "navigation": {
+      "currentUrl": "https://repay.prajjwalsigdel.com.np/",
+      "navigationRegions": [
+        {
+          "landmarkId": "e3",
+          "name": "",
+          "linkIds": [
+            "e4",
+            "e5",
+            "e6"
+          ]
+        }
+      ],
+      "linkLists": [],
+      "breadcrumb": null,
+      "earlyAnchorLinkIds": [
+        "e2"
+      ],
+      "targets": [
+        {
+          "href": "https://repay.prajjwalsigdel.com.np/",
+          "destination": "same-page",
+          "fileType": null,
+          "linkIds": [
+            "e2",
+            "e41"
+          ],
+          "labels": [
+            "Repay",
+            "BalanceBack"
+          ]
+        },
+        {
+          "href": "https://repay.prajjwalsigdel.com.np/marketplace",
+          "destination": "internal",
+          "fileType": null,
+          "linkIds": [
+            "e4",
+            "e44"
+          ],
+          "labels": [
+            "Marketplace"
+          ]
+        },
+        {
+          "href": "https://repay.prajjwalsigdel.com.np/how-it-works",
+          "destination": "internal",
+          "fileType": null,
+          "linkIds": [
+            "e5",
+            "e45"
+          ],
+          "labels": [
+            "How It Works"
+          ]
+        },
+        {
+          "href": "https://repay.prajjwalsigdel.com.np/contact",
+          "destination": "internal",
+          "fileType": null,
+          "linkIds": [
+            "e6",
+            "e52"
+          ],
+          "labels": [
+            "Contact",
+            "Contact Us"
+          ]
+        },
+        {
+          "href": "https://repay.prajjwalsigdel.com.np/login",
+          "destination": "internal",
+          "fileType": null,
+          "linkIds": [
+            "e48"
+          ],
+          "labels": [
+            "Login"
+          ]
+        },
+        {
+          "href": "https://repay.prajjwalsigdel.com.np/signup",
+          "destination": "internal",
+          "fileType": null,
+          "linkIds": [
+            "e49"
+          ],
+          "labels": [
+            "Get Started"
+          ]
+        }
+      ],
+      "relLinks": []
+    }
+  },
+  "behavior": {
+    "schemaVersion": "3.0",
+    "layer": "behavior",
+    "derivedFrom": {
+      "documentId": "mx95vqniwnzwzn",
+      "sequence": 4,
+      "capturedAt": "2026-12-04T16:03:55.509Z"
+    },
+    "declared": [
+      {
+        "id": "d_e2",
+        "elementId": "e2",
+        "kind": "jump-to-anchor",
+        "basis": "href points into this page",
+        "target": {
+          "url": "https://repay.prajjwalsigdel.com.np/",
+          "opensNewContext": false,
+          "formId": null,
+          "controlsElementIds": [],
+          "inputKind": null
+        },
+        "outcomeKnown": true,
+        "evidence": [
+          {
+            "elementId": "e2",
+            "field": "href",
+            "value": "https://repay.prajjwalsigdel.com.np/"
+          }
+        ]
+      },
+      {
+        "id": "d_e4",
+        "elementId": "e4",
+        "kind": "navigate",
+        "basis": "href",
+        "target": {
+          "url": "https://repay.prajjwalsigdel.com.np/marketplace",
+          "opensNewContext": false,
+          "formId": null,
+          "controlsElementIds": [],
+          "inputKind": null
+        },
+        "outcomeKnown": true,
+        "evidence": [
+          {
+            "elementId": "e4",
+            "field": "href",
+            "value": "https://repay.prajjwalsigdel.com.np/marketplace"
+          }
+        ]
+      },
+      {
+        "id": "d_e5",
+        "elementId": "e5",
+        "kind": "navigate",
+        "basis": "href",
+        "target": {
+          "url": "https://repay.prajjwalsigdel.com.np/how-it-works",
+          "opensNewContext": false,
+          "formId": null,
+          "controlsElementIds": [],
+          "inputKind": null
+        },
+        "outcomeKnown": true,
+        "evidence": [
+          {
+            "elementId": "e5",
+            "field": "href",
+            "value": "https://repay.prajjwalsigdel.com.np/how-it-works"
+          }
+        ]
+      },
+      {
+        "id": "d_e6",
+        "elementId": "e6",
+        "kind": "navigate",
+        "basis": "href",
+        "target": {
+          "url": "https://repay.prajjwalsigdel.com.np/contact",
+          "opensNewContext": false,
+          "formId": null,
+          "controlsElementIds": [],
+          "inputKind": null
+        },
+        "outcomeKnown": true,
+        "evidence": [
+          {
+            "elementId": "e6",
+            "field": "href",
+            "value": "https://repay.prajjwalsigdel.com.np/contact"
+          }
+        ]
+      },
+      {
+        "id": "d_e7",
+        "elementId": "e7",
+        "kind": "activate",
+        "basis": "button with no declared effect",
+        "target": {
+          "url": null,
+          "opensNewContext": false,
+          "formId": null,
+          "controlsElementIds": [],
+          "inputKind": null
+        },
+        "outcomeKnown": false,
+        "evidence": []
+      },
+      {
+        "id": "d_e8",
+        "elementId": "e8",
+        "kind": "activate",
+        "basis": "button with no declared effect",
+        "target": {
+          "url": null,
+          "opensNewContext": false,
+          "formId": null,
+          "controlsElementIds": [],
+          "inputKind": null
+        },
+        "outcomeKnown": false,
+        "evidence": []
+      },
+      {
+        "id": "d_e71",
+        "elementId": "e71",
+        "kind": "activate",
+        "basis": "button with no declared effect",
+        "target": {
+          "url": null,
+          "opensNewContext": false,
+          "formId": null,
+          "controlsElementIds": [],
+          "inputKind": null
+        },
+        "outcomeKnown": false,
+        "evidence": []
+      },
+      {
+        "id": "d_e72",
+        "elementId": "e72",
+        "kind": "activate",
+        "basis": "button with no declared effect",
+        "target": {
+          "url": null,
+          "opensNewContext": false,
+          "formId": null,
+          "controlsElementIds": [],
+          "inputKind": null
+        },
+        "outcomeKnown": false,
+        "evidence": []
+      },
+      {
+        "id": "d_e98",
+        "elementId": "e98",
+        "kind": "activate",
+        "basis": "button with no declared effect",
+        "target": {
+          "url": null,
+          "opensNewContext": false,
+          "formId": null,
+          "controlsElementIds": [],
+          "inputKind": null
+        },
+        "outcomeKnown": false,
+        "evidence": []
+      },
+      {
+        "id": "d_e99",
+        "elementId": "e99",
+        "kind": "activate",
+        "basis": "button with no declared effect",
+        "target": {
+          "url": null,
+          "opensNewContext": false,
+          "formId": null,
+          "controlsElementIds": [],
+          "inputKind": null
+        },
+        "outcomeKnown": false,
+        "evidence": []
+      },
+      {
+        "id": "d_e41",
+        "elementId": "e41",
+        "kind": "jump-to-anchor",
+        "basis": "href points into this page",
+        "target": {
+          "url": "https://repay.prajjwalsigdel.com.np/",
+          "opensNewContext": false,
+          "formId": null,
+          "controlsElementIds": [],
+          "inputKind": null
+        },
+        "outcomeKnown": true,
+        "evidence": [
+          {
+            "elementId": "e41",
+            "field": "href",
+            "value": "https://repay.prajjwalsigdel.com.np/"
+          }
+        ]
+      },
+      {
+        "id": "d_e44",
+        "elementId": "e44",
+        "kind": "navigate",
+        "basis": "href",
+        "target": {
+          "url": "https://repay.prajjwalsigdel.com.np/marketplace",
+          "opensNewContext": false,
+          "formId": null,
+          "controlsElementIds": [],
+          "inputKind": null
+        },
+        "outcomeKnown": true,
+        "evidence": [
+          {
+            "elementId": "e44",
+            "field": "href",
+            "value": "https://repay.prajjwalsigdel.com.np/marketplace"
+          }
+        ]
+      },
+      {
+        "id": "d_e45",
+        "elementId": "e45",
+        "kind": "navigate",
+        "basis": "href",
+        "target": {
+          "url": "https://repay.prajjwalsigdel.com.np/how-it-works",
+          "opensNewContext": false,
+          "formId": null,
+          "controlsElementIds": [],
+          "inputKind": null
+        },
+        "outcomeKnown": true,
+        "evidence": [
+          {
+            "elementId": "e45",
+            "field": "href",
+            "value": "https://repay.prajjwalsigdel.com.np/how-it-works"
+          }
+        ]
+      },
+      {
+        "id": "d_e48",
+        "elementId": "e48",
+        "kind": "navigate",
+        "basis": "href",
+        "target": {
+          "url": "https://repay.prajjwalsigdel.com.np/login",
+          "opensNewContext": false,
+          "formId": null,
+          "controlsElementIds": [],
+          "inputKind": null
+        },
+        "outcomeKnown": true,
+        "evidence": [
+          {
+            "elementId": "e48",
+            "field": "href",
+            "value": "https://repay.prajjwalsigdel.com.np/login"
+          }
+        ]
+      },
+      {
+        "id": "d_e49",
+        "elementId": "e49",
+        "kind": "navigate",
+        "basis": "href",
+        "target": {
+          "url": "https://repay.prajjwalsigdel.com.np/signup",
+          "opensNewContext": false,
+          "formId": null,
+          "controlsElementIds": [],
+          "inputKind": null
+        },
+        "outcomeKnown": true,
+        "evidence": [
+          {
+            "elementId": "e49",
+            "field": "href",
+            "value": "https://repay.prajjwalsigdel.com.np/signup"
+          }
+        ]
+      },
+      {
+        "id": "d_e52",
+        "elementId": "e52",
+        "kind": "navigate",
+        "basis": "href",
+        "target": {
+          "url": "https://repay.prajjwalsigdel.com.np/contact",
+          "opensNewContext": false,
+          "formId": null,
+          "controlsElementIds": [],
+          "inputKind": null
+        },
+        "outcomeKnown": true,
+        "evidence": [
+          {
+            "elementId": "e52",
+            "field": "href",
+            "value": "https://repay.prajjwalsigdel.com.np/contact"
+          }
+        ]
+      }
+    ],
+    "observed": [
+      {
+        "observationId": "o1",
+        "at": "2026-12-04T15:51:49.984Z",
+        "windowMs": 1201,
+        "trigger": {
+          "ref": {
+            "documentId": "mx95vqniwnzwzn",
+            "id": "e11",
+            "selector": "html > body > main > section:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(1)",
+            "fingerprint": "1e86c98b",
+            "role": "button",
+            "name": "Explore Marketplace"
+          },
+          "eventType": "click",
+          "isTrusted": true
+        },
+        "outcomes": [
+          {
+            "type": "no-change-observed"
+          }
+        ]
+      },
+      {
+        "observationId": "o2",
+        "at": "2026-12-04T15:51:56.055Z",
+        "windowMs": 1201,
+        "trigger": {
+          "ref": {
+            "documentId": "mx95vqniwnzwzn",
+            "id": "e54",
+            "selector": "html > body > main > section > div:nth-of-type(2) > a",
+            "fingerprint": "5c8fb41a",
+            "role": "button",
+            "name": "Create a listing"
+          },
+          "eventType": "click",
+          "isTrusted": true
+        },
+        "outcomes": [
+          {
+            "type": "url-changed",
+            "from": "https://repay.prajjwalsigdel.com.np/marketplace",
+            "to": "https://repay.prajjwalsigdel.com.np/marketplace/create"
+          },
+          {
+            "type": "nodes-changed",
+            "added": 9,
+            "removed": 7
+          }
+        ]
+      },
+      {
+        "observationId": "o3",
+        "at": "2026-12-04T15:51:57.400Z",
+        "windowMs": 440,
+        "trigger": {
+          "ref": {
+            "documentId": "mx95vqniwnzwzn",
+            "id": "e55",
+            "selector": "html > body > main > section > div:nth-of-type(2) > form",
+            "fingerprint": "a6ed1949",
+            "role": "form",
+            "name": ""
+          },
+          "eventType": "click",
+          "isTrusted": true
+        },
+        "outcomes": [
+          {
+            "type": "no-change-observed"
+          }
+        ]
+      },
+      {
+        "observationId": "o4",
+        "at": "2026-12-04T15:51:57.840Z",
+        "windowMs": 1200,
+        "trigger": {
+          "ref": {
+            "documentId": "mx95vqniwnzwzn",
+            "id": "e55",
+            "selector": "html > body > main > section > div:nth-of-type(2) > form",
+            "fingerprint": "a6ed1949",
+            "role": "form",
+            "name": ""
+          },
+          "eventType": "click",
+          "isTrusted": true
+        },
+        "outcomes": [
+          {
+            "type": "no-change-observed"
+          }
+        ]
+      },
+      {
+        "observationId": "o5",
+        "at": "2026-12-04T15:51:59.264Z",
+        "windowMs": 943,
+        "trigger": {
+          "ref": {
+            "documentId": "mx95vqniwnzwzn",
+            "id": "e55",
+            "selector": "html > body > main > section > div:nth-of-type(2) > form",
+            "fingerprint": "a6ed1949",
+            "role": "form",
+            "name": ""
+          },
+          "eventType": "click",
+          "isTrusted": true
+        },
+        "outcomes": [
+          {
+            "type": "no-change-observed"
+          }
+        ]
+      },
+      {
+        "observationId": "o6",
+        "at": "2026-12-04T15:52:00.207Z",
+        "windowMs": 703,
+        "trigger": {
+          "ref": {
+            "documentId": "mx95vqniwnzwzn",
+            "id": "e56",
+            "selector": "#balance-amount",
+            "fingerprint": "3349609f",
+            "role": "textbox",
+            "name": "Balance amount (Rs.)"
+          },
+          "eventType": "click",
+          "isTrusted": true
+        },
+        "outcomes": [
+          {
+            "type": "no-change-observed"
+          }
+        ]
+      },
+      {
+        "observationId": "o7",
+        "at": "2026-12-04T15:52:00.910Z",
+        "windowMs": 593,
+        "trigger": {
+          "ref": {
+            "documentId": "mx95vqniwnzwzn",
+            "id": "e56",
+            "selector": "#balance-amount",
+            "fingerprint": "3349609f",
+            "role": "textbox",
+            "name": "Balance amount (Rs.)"
+          },
+          "eventType": "change",
+          "isTrusted": true
+        },
+        "outcomes": [
+          {
+            "type": "no-change-observed"
+          }
+        ]
+      },
+      {
+        "observationId": "o8",
+        "at": "2026-12-04T15:52:01.503Z",
+        "windowMs": 622,
+        "trigger": {
+          "ref": {
+            "documentId": "mx95vqniwnzwzn",
+            "id": "e57",
+            "selector": "#asking-price",
+            "fingerprint": "70d7bb4d",
+            "role": "textbox",
+            "name": "Asking price (Rs.)"
+          },
+          "eventType": "click",
+          "isTrusted": true
+        },
+        "outcomes": [
+          {
+            "type": "nodes-changed",
+            "added": 2,
+            "removed": 1
+          }
+        ]
+      },
+      {
+        "observationId": "o9",
+        "at": "2026-12-04T15:52:02.126Z",
+        "windowMs": 594,
+        "trigger": {
+          "ref": {
+            "documentId": "mx95vqniwnzwzn",
+            "id": "e57",
+            "selector": "#asking-price",
+            "fingerprint": "70d7bb4d",
+            "role": "textbox",
+            "name": "Asking price (Rs.)"
+          },
+          "eventType": "change",
+          "isTrusted": true
+        },
+        "outcomes": [
+          {
+            "type": "no-change-observed"
+          }
+        ]
+      },
+      {
+        "observationId": "o10",
+        "at": "2026-12-04T15:52:02.720Z",
+        "windowMs": 931,
+        "trigger": {
+          "ref": {
+            "documentId": "mx95vqniwnzwzn",
+            "id": "e58",
+            "selector": "#listing-title",
+            "fingerprint": "c636548f",
+            "role": "textbox",
+            "name": "Listing title"
+          },
+          "eventType": "click",
+          "isTrusted": true
+        },
+        "outcomes": [
+          {
+            "type": "no-change-observed"
+          }
+        ]
+      },
+      {
+        "observationId": "o11",
+        "at": "2026-12-04T15:52:03.651Z",
+        "windowMs": 708,
+        "trigger": {
+          "ref": {
+            "documentId": "mx95vqniwnzwzn",
+            "id": "e58",
+            "selector": "#listing-title",
+            "fingerprint": "c636548f",
+            "role": "textbox",
+            "name": "Listing title"
+          },
+          "eventType": "change",
+          "isTrusted": true
+        },
+        "outcomes": [
+          {
+            "type": "no-change-observed"
+          }
+        ]
+      },
+      {
+        "observationId": "o12",
+        "at": "2026-12-04T15:52:04.359Z",
+        "windowMs": 1201,
+        "trigger": {
+          "ref": {
+            "documentId": "mx95vqniwnzwzn",
+            "id": "e59",
+            "selector": "#listing-description",
+            "fingerprint": "f75ab963",
+            "role": "textbox",
+            "name": "Description"
+          },
+          "eventType": "click",
+          "isTrusted": true
+        },
+        "outcomes": [
+          {
+            "type": "no-change-observed"
+          }
+        ]
+      },
+      {
+        "observationId": "o13",
+        "at": "2026-12-04T15:52:17.097Z",
+        "windowMs": 94,
+        "trigger": {
+          "ref": {
+            "documentId": "mx95vqniwnzwzn",
+            "id": "e59",
+            "selector": "#listing-description",
+            "fingerprint": "f75ab963",
+            "role": "textbox",
+            "name": "Description"
+          },
+          "eventType": "change",
+          "isTrusted": true
+        },
+        "outcomes": [
+          {
+            "type": "no-change-observed"
+          }
+        ]
+      },
+      {
+        "observationId": "o14",
+        "at": "2026-12-04T15:52:17.191Z",
+        "windowMs": 683,
+        "trigger": {
+          "ref": {
+            "documentId": "mx95vqniwnzwzn",
+            "id": "e60",
+            "selector": "#listing-location",
+            "fingerprint": "6a71490c",
+            "role": "textbox",
+            "name": "Location"
+          },
+          "eventType": "click",
+          "isTrusted": true
+        },
+        "outcomes": [
+          {
+            "type": "no-change-observed"
+          }
+        ]
+      },
+      {
+        "observationId": "o15",
+        "at": "2026-12-04T15:52:17.874Z",
+        "windowMs": 862,
+        "trigger": {
+          "ref": {
+            "documentId": "mx95vqniwnzwzn",
+            "id": "e60",
+            "selector": "#listing-location",
+            "fingerprint": "6a71490c",
+            "role": "textbox",
+            "name": "Location"
+          },
+          "eventType": "change",
+          "isTrusted": true
+        },
+        "outcomes": [
+          {
+            "type": "no-change-observed"
+          }
+        ]
+      },
+      {
+        "observationId": "o16",
+        "at": "2026-12-04T15:52:18.736Z",
+        "windowMs": 1200,
+        "trigger": {
+          "ref": {
+            "documentId": "mx95vqniwnzwzn",
+            "id": "e61",
+            "selector": "html > body > main > section > div:nth-of-type(2) > form > div > div:nth-of-type(2) > button",
+            "fingerprint": "54daa6b6",
+            "role": "button",
+            "name": "Publish listing"
+          },
+          "eventType": "click",
+          "isTrusted": true
+        },
+        "outcomes": [
+          {
+            "type": "no-change-observed"
+          }
+        ]
+      }
+    ]
+  },
+  "enrichment": null
+}

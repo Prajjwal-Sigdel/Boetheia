@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Boētheia</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Boētheia</h1>
+    <div id="status" role="status" aria-live="polite">Starting…</div>
+  </header>
+  <div class="toolbar">
+    <button id="capture" type="button">Re-capture</button>
+    <button id="record" type="button">Start recording</button>
+    <button id="copy-context" type="button" disabled>Copy AI context</button>
+    <button id="copy-json" type="button" disabled>Copy JSON</button>
+  </div>
+  <main id="result"></main>
+  <script src="dist/popup.js"></script>
+</body>
+</html>

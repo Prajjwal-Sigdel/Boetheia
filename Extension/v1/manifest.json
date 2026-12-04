@@ -1,0 +1,8 @@
+{
+  "manifest_version": 3,
+  "name": "Boētheia",
+  "version": "0.3.0",
+  "description": "Builds a structured, privacy-conscious picture of the current page to guide navigation.",
+  "action": { "default_title": "Boētheia", "default_popup": "popup.html" },
+  "permissions": ["activeTab", "scripting", "storage"]
+}
