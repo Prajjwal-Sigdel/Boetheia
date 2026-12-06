@@ -1,19 +1,8 @@
 {
   "manifest_version": 3,
-<<<<<<< HEAD
   "name": "Boētheia",
   "version": "0.3.0",
   "description": "Builds a structured, privacy-conscious picture of the current page to guide navigation.",
   "action": { "default_title": "Boētheia", "default_popup": "popup.html" },
   "permissions": ["activeTab", "scripting", "storage"]
-=======
-  "name": "Boētheia Page Inspector (V1)",
-  "version": "0.1.0",
-  "description": "Sample extension: inspects the current page and lists its title, URL, headings, links, buttons, form controls (never their values), roles and accessible names.",
-  "action": {
-    "default_title": "Inspect this page",
-    "default_popup": "popup.html"
-  },
-  "permissions": ["activeTab", "scripting"]
->>>>>>> 6f780a8 (Removed boetheia-page-inspector)
 }
