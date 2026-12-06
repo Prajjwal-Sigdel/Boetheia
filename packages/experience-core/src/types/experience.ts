@@ -3,5 +3,5 @@ export interface Experience{
     title: string;
     website: {domain: string};
     goal: { intent: string, synonyms: string[] };
-    workflow: {steps_id: string; description: string}[];
+    workflow: {step_id: string; description: string}[];
 }

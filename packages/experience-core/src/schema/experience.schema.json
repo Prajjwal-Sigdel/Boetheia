@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://boetheia.dev/schemas/experience.schema.json",
+  "title": "Experience",
+  "type": "object",
+  "required": ["id", "title", "website", "goal", "workflow"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "title": { "type": "string", "minLength": 1 },
+    "website": {
+      "type": "object",
+      "required": ["domain"],
+      "additionalProperties": false,
+      "properties": { "domain": { "type": "string", "minLength": 1 } }
+    },
+    "goal": {
+      "type": "object",
+      "required": ["intent", "synonyms"],
+      "additionalProperties": false,
+      "properties": {
+        "intent": { "type": "string", "minLength": 1 },
+        "synonyms": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "workflow": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["step_id", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "step_id": { "type": "string", "minLength": 1 },
+          "description": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}
