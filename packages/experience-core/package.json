@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test \"tests/**/*.test.ts\""
+    "test": "tsx --test \"tests/**/*.test.ts\"",
+    "validate:experiences": "tsx scripts/validate-experiences.ts"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",

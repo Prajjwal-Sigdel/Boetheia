@@ -1,0 +1,14 @@
+{
+  "id": "exp_find_official_contacts",
+  "title": "Find official contact information",
+  "website": { "domain": "transport.example.gov" },
+  "goal": {
+    "intent": "find official contact information",
+    "synonyms": ["office phone number", "contact the department", "find office contacts"]
+  },
+  "workflow": [
+    { "step_id": "step_001", "description": "Open the About Us section in the main navigation." },
+    { "step_id": "step_002", "description": "Open the Office Directory page." },
+    { "step_id": "step_003", "description": "Find the Contact Information for the office you need." }
+  ]
+}

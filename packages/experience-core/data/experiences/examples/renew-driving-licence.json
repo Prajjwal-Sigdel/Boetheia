@@ -1,0 +1,14 @@
+{
+  "id": "exp_renew_driving_licence",
+  "title": "Find the driving licence renewal service",
+  "website": { "domain": "transport.example.gov" },
+  "goal": {
+    "intent": "renew driving licence",
+    "synonyms": ["licence renewal", "renew my licence", "extend driving license"]
+  },
+  "workflow": [
+    { "step_id": "step_001", "description": "Open the Citizen Services menu in the main navigation." },
+    { "step_id": "step_002", "description": "Select the Driving Licence section." },
+    { "step_id": "step_003", "description": "Find and open the Renew Licence service." }
+  ]
+}
