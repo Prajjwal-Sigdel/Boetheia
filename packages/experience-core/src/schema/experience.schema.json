@@ -3,9 +3,10 @@
   "$id": "https://boetheia.dev/schemas/experience.schema.json",
   "title": "Experience",
   "type": "object",
-  "required": ["id", "title", "website", "goal", "workflow"],
+  "required": ["id", "title", "website", "goal", "workflow", "schema_version"],
   "additionalProperties": false,
   "properties": {
+    "schema_version": { "type": "string", "const": "1.0" },
     "id": { "type": "string", "minLength": 1 },
     "title": { "type": "string", "minLength": 1 },
     "website": {

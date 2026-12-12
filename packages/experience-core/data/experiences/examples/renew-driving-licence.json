@@ -1,4 +1,5 @@
 {
+  "schema_version": "1.0",
   "id": "exp_renew_driving_licence",
   "title": "Find the driving licence renewal service",
   "website": { "domain": "transport.example.gov" },

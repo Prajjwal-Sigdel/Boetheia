@@ -1,4 +1,5 @@
 {
+  "schema_version": "1.0",
   "id": "exp_find_official_contacts",
   "title": "Find official contact information",
   "website": { "domain": "transport.example.gov" },

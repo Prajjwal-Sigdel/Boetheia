@@ -4,6 +4,7 @@ import type { Experience } from "../src/types/experience.js";
 
 test("smoke",() => {
     const e: Experience = {
+        schema_version: "1.0",
         id: "a",
         title: "t",
         website: {domain: "x.gov"},

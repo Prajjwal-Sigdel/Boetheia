@@ -1,4 +1,5 @@
 export interface Experience{
+    schema_version: "1.0";
     id: string;
     title: string;
     website: {domain: string};
